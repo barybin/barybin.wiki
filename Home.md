@@ -32,3 +32,5 @@ fi
 
 Для просмотра текущих установок нужно набрать ulimit -a 
 (http://www.opennet.ru/base/sys/ulimit_mc.txt.html)
+
+https://www.nxp.com/docs/en/user-guide/LITE5200BUBPG.pdf
