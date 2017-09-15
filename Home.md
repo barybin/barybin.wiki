@@ -33,4 +33,19 @@ fi
 Для просмотра текущих установок нужно набрать ulimit -a 
 (http://www.opennet.ru/base/sys/ulimit_mc.txt.html)
 
+
+5. U-boot
 https://www.nxp.com/docs/en/user-guide/LITE5200BUBPG.pdf
+
+6. Makefile 
+obj-m := awusb.o
+KDIR := /home/olimex/a20-olimex/linux-sunxi/                    # Путь где хранится ядро 
+PWD := $(shell pwd)
+
+default:
+        $(MAKE) -C $(KDIR) SUBDIRS=$(PWD) modules
+clean:
+        $(MAKE) -C $(KDIR) SUBDIRS=$(PWD) clean
+        rm -rf Module.markers module.order module.sysvers
+
+
