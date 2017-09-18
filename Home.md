@@ -1,4 +1,3 @@
-
 ### 1. `spidev SPI buffer size`
 
 #spidev.bufsiz=32768
@@ -19,7 +18,6 @@ ulimit на примере ограниений пользователя game
 Итак, добавим в конец /etc/profile:
 
 if [ "$USER" = "game" ]; then
-
     ulimit -c 0 # Запрещаем создавать core файлы
     ulimit -d 48000 # Ограничиваем максимальный размер сегмента данных в 48 MB
     ulimit -s 8192  # Ограничиваем максимальный размер стэка в 8 MB
@@ -34,9 +32,11 @@ fi
 (http://www.opennet.ru/base/sys/ulimit_mc.txt.html)
 
 ### 5. U-boot
+
 https://www.nxp.com/docs/en/user-guide/LITE5200BUBPG.pdf
 
 ### 6. Makefile 
+
 obj-m := awusb.o
 KDIR := /home/olimex/a20-olimex/linux-sunxi/                    # Путь где хранится ядро 
 PWD := $(shell pwd)
@@ -46,5 +46,10 @@ default:
 clean:
         $(MAKE) -C $(KDIR) SUBDIRS=$(PWD) clean
         rm -rf Module.markers module.order module.sysvers
+
+### 7. Wifi на Raspberry Pi
+
+http://blablacode.ru/raspberry-pi/509
+
 
 
