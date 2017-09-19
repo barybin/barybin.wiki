@@ -51,5 +51,7 @@ clean:
 
 http://blablacode.ru/raspberry-pi/509
 
+### 8. AT команды
 
+http://m2msupport.net/m2msupport/tutorial-for-simcom-m2m-modules/
 
