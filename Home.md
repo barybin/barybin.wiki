@@ -55,3 +55,7 @@ http://blablacode.ru/raspberry-pi/509
 
 http://m2msupport.net/m2msupport/tutorial-for-simcom-m2m-modules/
 
+### 9. ADB
+
+sudo add-apt-repository ppa:nilarimogard/webupd8
+sudo apt-get update && sudo apt-get install android-tools-adb android-tools-fastboot
