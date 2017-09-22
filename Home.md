@@ -59,3 +59,35 @@ http://m2msupport.net/m2msupport/tutorial-for-simcom-m2m-modules/
 
 sudo add-apt-repository ppa:nilarimogard/webupd8
 sudo apt-get update && sudo apt-get install android-tools-adb android-tools-fastboot
+
+### 10. Backup 
+
+Как сделать бекап разделов AllWinner A23 через ADB 
+1. Заходим в командную строку (Выполнить --> вводим "cmd").
+2. Вводим в командной строке: "cd C:/путь к программе adb/".
+3. Что бы проверить, подключен ли наш планшет в режиме adb, вводим: "adb devices".
+4. Если отобразилось что то типо этого ”20080411 device” , то вводим: "adb shell".
+5. Если в планшете не установлена карта памяти установите ее желательно более 1GB.
+6. Создаём папку "backup" на карте памяти: mkdir /mnt/extsd/backup
+7. Смотрим список блоков на нашем планшете: cat /proc/partitions
+8. Теперь приступаем к созданию бэкапа, по очереди набираем в командной строке:
+dd if=/dev/block/nanda of=/mnt/extsd/backup/boot.img
+dd if=/dev/block/nandb of=/mnt/extsd/backup/root.img
+dd if=/dev/block/nandc of=/mnt/extsd/backup/system.img
+dd if=/dev/block/nandd of=/mnt/extsd/backup/data.img
+dd if=/dev/block/nandf of=/mnt/extsd/backup/recovery.img
+Hа карте памяти, в папке "backup", появятся образы системы.
+
+Bосстановлениe Allwiner a23
+
+1. Закидываем папку "backup" на карту памяти.
+2. Выполняем пункты 1,2,3,4 из "backup".
+3. Теперь приступаем к восстановлению, по очереди набираем в командной строке:
+dd if=/mnt/extsd/backup/boot.img of=/dev/block/nanda
+dd if=/mnt/extsd/backup/root.img of=/dev/block/nandb
+dd if=/mnt/extsd/backup/system.img of=/dev/block/nandc
+dd if=/mnt/extsd/backup/data.img of=/dev/block/nandd
+dd if=/mnt/extsd/backup/recovery.img of=/dev/block/nandf
+4. Ждем загрузки файлов - это может занять довольно много времени, вытаскиваем кабель и перезагружаем планшет.
+
+
