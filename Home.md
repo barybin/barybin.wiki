@@ -93,4 +93,7 @@ dd if=/mnt/extsd/backup/recovery.img of=/dev/block/nandf
 
 ### 11
 http://www.mtkfirmware.com/content/linux-commands-instructions-tools-unpacking-and-repacking-system-images-mtk-devices-ext4-and
+
 https://www.youtube.com/watch?v=2AdI564L714
+
+http://www.allmost.org/2012/11/how-to-allwinner-image-building-or.html
