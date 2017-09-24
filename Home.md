@@ -91,3 +91,6 @@ dd if=/mnt/extsd/backup/recovery.img of=/dev/block/nandf
 4. Ждем загрузки файлов - это может занять довольно много времени, вытаскиваем кабель и перезагружаем планшет.
 
 
+### 11
+http://www.mtkfirmware.com/content/linux-commands-instructions-tools-unpacking-and-repacking-system-images-mtk-devices-ext4-and
+https://www.youtube.com/watch?v=2AdI564L714
