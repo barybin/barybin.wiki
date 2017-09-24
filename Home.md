@@ -97,3 +97,5 @@ http://www.mtkfirmware.com/content/linux-commands-instructions-tools-unpacking-a
 https://www.youtube.com/watch?v=2AdI564L714
 
 http://www.allmost.org/2012/11/how-to-allwinner-image-building-or.html
+
+http://forum.china-iphone.ru/mtk-firmwareadapter-tool-2-0-0-5-t24506.html
