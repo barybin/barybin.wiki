@@ -17,5 +17,8 @@ http://www.wiki.xilinx.com/Build+Linux+for+Zynq-7000+AP+SoC+using+Buildroot
 
 https://eewiki.net/display/linuxonarm/Zynq-7000#Zynq-7000-RemovemicroSD/SDcard
 
-
+#5. 
+https://habrahabr.ru/users/des333/posts/
+https://habrahabr.ru/users/nckma/posts/
+https://habrahabr.ru/users/ishevchuk/
 
