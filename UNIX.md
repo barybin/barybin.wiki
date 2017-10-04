@@ -11,3 +11,5 @@ sshd: y.y.y.y, z.z.z.z
 а в /etc/hosts.deny - запрет всем остальным: 
 sshd: ALL
 
+### 4 Rasberry pi
+http://it-inside.org/category/raspberry-pi/
