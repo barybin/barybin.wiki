@@ -13,3 +13,6 @@ sshd: ALL
 
 ### 4 Rasberry pi
 http://it-inside.org/category/raspberry-pi/
+
+### 5 Как закрыть доступ к ssh с помощью iptables.
+http://it-inside.org/2014/07/linux-wiki-how-to-close-access-to-ssh-using-iptables/
