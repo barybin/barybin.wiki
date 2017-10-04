@@ -1,5 +1,13 @@
 ### 1 Установка и настройка sudo в Debian 7
 http://debian-help.ru/articles/ustanovka-i-nastroika-sudo-v-debian-7/
 
-### 2 
+### 2 SSH
 https://habrahabr.ru/post/89473/
+
+### 3  SSH доступ только определённым IP
+Если sshd собирался с поддержкой tcp-wrappers или запускается через tcpd, то можно список адресов, с которых "вход разрешен", указать в /etc/hosts.allow: 
+sshd: 127.0.0.1, 192.168., x.x.x.x 
+sshd: y.y.y.y, z.z.z.z 
+а в /etc/hosts.deny - запрет всем остальным: 
+sshd: ALL
+
