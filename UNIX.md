@@ -30,13 +30,21 @@ network={
 ### 7 Удаленный доступа к GUI в Linux x2go
 https://geektimes.ru/post/255084/
 
-### 8 НАСТРОЙКА ПАРАМЕТРОВ УЧЕТНОЙ ЗАПИСИ
+### 8 НАСТРОЙКА SSH на директорию
+
+/etc/ssh/sshd_config: 
+Match Group managers
+ChrootDirectory %h
+ForceCommand internal-sftp
+AllowTcpForwarding no
+
+ПАРАМЕТРЫ УЧЕТНОЙ ЗАПИСИ
 
 Создаем пользователя sftp:
-$ sudo useradd sftp -g www-data -s /bin/false -d /folder
+$ sudo useradd sftp -g managers -s /bin/false -d /folder
 Если пользователь уже присутствует в системе, изменить его параметры можно с помощью комманды usermod: 
 Устанавливаем группу пользователя:
-$ sudo usermod sftp -g www-data
+$ sudo usermod sftp -g managers
 Запрещаем пользователю доступ к комадной оболочке:
 $ sudo usermod sftp -s /bin/false
 Устанавливаем домашнюю директорию пользователя:
