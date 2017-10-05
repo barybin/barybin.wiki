@@ -27,3 +27,6 @@ network={
         key_mgmt=WPA-PSK
 }
 
+### 7 Удаленный доступа к GUI в Linux x2go
+https://geektimes.ru/post/255084/
+
