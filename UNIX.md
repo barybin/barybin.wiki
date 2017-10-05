@@ -16,3 +16,14 @@ http://it-inside.org/category/raspberry-pi/
 
 ### 5 Как закрыть доступ к ssh с помощью iptables.
 http://it-inside.org/2014/07/linux-wiki-how-to-close-access-to-ssh-using-iptables/
+
+### 6 wifi
+$ sudo apt-get install wpasupplicant wireless-tools
+$ sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+
+network={
+        ssid="<ssid>"
+        psk="<пароль>"
+        key_mgmt=WPA-PSK
+}
+
