@@ -43,3 +43,8 @@ $ sudo usermod sftp -s /bin/false
 $ sudo usermod sftp -d /home/folder
 После внесения изменений в конфигурацию, для применения изменений, SSH сервер следует перезапустить:
 $ sudo service ssh restart
+
+### 9 ACL
+setfacl -m g:group1:rw /path/otdel1
+setfacl -m g:group2:r /path/otdel2
+
