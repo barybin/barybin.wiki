@@ -56,3 +56,7 @@ $ sudo service ssh restart
 setfacl -m g:group1:rw /path/otdel1
 setfacl -m g:group2:r /path/otdel2
 
+### 10 СОПРОВОЖДЕНИЕ И АДМИНИСТРИРОВАНИЕ UNIX СИСТЕМ
+https://codebeer.ru/spisok-ustanovlennyh-paketov-v-debian/
+
+
