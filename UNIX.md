@@ -59,4 +59,6 @@ setfacl -m g:group2:r /path/otdel2
 ### 10 СОПРОВОЖДЕНИЕ И АДМИНИСТРИРОВАНИЕ UNIX СИСТЕМ
 https://codebeer.ru/spisok-ustanovlennyh-paketov-v-debian/
 
+### 11 Чтение bmp в C++
+https://ziggi.org/chtenie-bmp-v-cpp/
 
