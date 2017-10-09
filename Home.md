@@ -113,3 +113,4 @@ This will take a while - so relax.
    swapon /var/swapfile and hit Return / Enter.
 Finally, reboot with reboot and hit Return / Enter.
 You now have a fully working SWAP file
+https://www.raspberrypi.org/forums/viewtopic.php?t=46911
