@@ -102,7 +102,7 @@ http://forum.china-iphone.ru/mtk-firmwareadapter-tool-2-0-0-5-t24506.html
 
 
 
-###12 SWAP file
+### 12 SWAP file
 
 Swap isn't usually necessary - but is recommended.
 Type the following as root (login, then type sudo -i):
