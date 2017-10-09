@@ -101,4 +101,15 @@ http://www.allmost.org/2012/11/how-to-allwinner-image-building-or.html
 http://forum.china-iphone.ru/mtk-firmwareadapter-tool-2-0-0-5-t24506.html
 
 
-###12
+
+###12 SWAP file
+
+Swap isn't usually necessary - but is recommended.
+Type the following as root (login, then type sudo -i):
+  cd /var and hit Return / Enter.
+   dd if=/dev/zero of=swapfile bs=1M count=256 and hit Return / Enter. <-- Set 256 to be any value you wish (in Megabytes)
+This will take a while - so relax.
+   mkswap /var/swapfile and hit Return / Enter.
+   swapon /var/swapfile and hit Return / Enter.
+Finally, reboot with reboot and hit Return / Enter.
+You now have a fully working SWAP file
