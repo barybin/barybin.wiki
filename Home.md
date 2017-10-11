@@ -114,3 +114,7 @@ This will take a while - so relax.
 Finally, reboot with reboot and hit Return / Enter.
 You now have a fully working SWAP file
 https://www.raspberrypi.org/forums/viewtopic.php?t=46911
+
+### 13 Команда в автозагрузку
+# sudo nano /etc/rc.local
+И помещаем наши команды чуть выше строчки с exit 0.
