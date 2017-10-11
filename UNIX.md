@@ -59,6 +59,9 @@ setfacl -m g:group2:r /path/otdel2
 ### 10 СОПРОВОЖДЕНИЕ И АДМИНИСТРИРОВАНИЕ UNIX СИСТЕМ
 https://codebeer.ru/spisok-ustanovlennyh-paketov-v-debian/
 
-### 11 Чтение bmp в C++
-https://ziggi.org/chtenie-bmp-v-cpp/
-
+### 11 Запретить SSH для конкретного пользователя из внешней сети
+AllowGroups sshusers
+DenyUsers localuser@!192.168.2.*,
+Обратите внимание на запятую после звездочки. Таким образом, синтаксис, используемый !для отрицания смысла совпадения имени хоста, должен быть:
+DenyUsers localuser@!192.168.2.*,!10.8.0.*,
+это означает, что localuser не должен подключаться, если хост отличается от того, что находится в списке
