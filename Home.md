@@ -122,3 +122,7 @@ https://www.raspberrypi.org/forums/viewtopic.php?t=46911
 # update-rc.d имя_в_initd defaults
 Удаление скрипта из автозагрузки:
 # update-rc.d -f имя_в_initd remove
+
+### 14
+https://www.dns-shop.ru/product/b95ffbfdc33830b1/mikrokomputer-raspberry-pi-model-b/
+
