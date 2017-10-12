@@ -67,5 +67,7 @@ DenyUsers localuser@!192.168.2.*,!10.8.0.*,
 это означает, что localuser не должен подключаться, если хост отличается от того, что находится в списке
 
 ### 12 Daemon
+http://www.netzmafia.de/skripten/unix/linux-daemon-howto.html
 http://www.thegeekstuff.com/2012/02/c-daemon-process/
+
 
