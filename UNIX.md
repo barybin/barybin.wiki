@@ -79,3 +79,23 @@ https://habrahabr.ru/post/332294/
 ### 15 Web Server with WordPress
 https://projects.raspberrypi.org/en/projects/lamp-web-server-with-wordpress
 
+### 16 DynDNS
+
+http://blog.mivia.dk/free-dynamic-dns-for-raspberry-pi/
+
+
+
+### 17 Камера
+Транслируем видеопоток с IP-камеры с помощью WebRTC
+https://habrahabr.ru/post/229243/
+
+
+
+
+
+
+
+
+
+
+
