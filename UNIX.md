@@ -98,6 +98,8 @@ https://help.keenetic.net/hc/ru/articles/213965609-%D0%9D%D0%B0%D1%81%D1%82%D1%8
 ### 17 Камера
 Транслируем видеопоток с IP-камеры с помощью WebRTC
 https://habrahabr.ru/post/229243/
+IP Webcam
+http://www.instructables.com/id/Intel-Edison-IP-Webcam/
 
 
 
