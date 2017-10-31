@@ -82,6 +82,12 @@ https://projects.raspberrypi.org/en/projects/lamp-web-server-with-wordpress
 ### 16 DynDNS
 
 http://blog.mivia.dk/free-dynamic-dns-for-raspberry-pi/
+Транслируем видеопоток с IP-камеры с помощью WebRTC
+https://habrahabr.ru/post/229243/
+Raspberry Pi. Передача видео для дистанционного управления
+https://habrahabr.ru/post/153611/
+
+
 
 
 
