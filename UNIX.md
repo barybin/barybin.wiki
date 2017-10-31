@@ -70,4 +70,10 @@ DenyUsers localuser@!192.168.2.*,!10.8.0.*,
 http://www.netzmafia.de/skripten/unix/linux-daemon-howto.html
 http://www.thegeekstuff.com/2012/02/c-daemon-process/
 
+### 13 Установка KDE
+https://geekelectronics.org/raspberry-pi/raspberry-pi-ustanovka-kde.html
+
+### 14 Полное руководство по переходу с HTTP на HTTPS
+https://habrahabr.ru/post/332294/
+
 
