@@ -76,4 +76,6 @@ https://geekelectronics.org/raspberry-pi/raspberry-pi-ustanovka-kde.html
 ### 14 Полное руководство по переходу с HTTP на HTTPS
 https://habrahabr.ru/post/332294/
 
+### 15 Web Server with WordPress
+https://projects.raspberrypi.org/en/projects/lamp-web-server-with-wordpress
 
