@@ -126,3 +126,4 @@ https://www.raspberrypi.org/forums/viewtopic.php?t=46911
 ### 14
 https://www.dns-shop.ru/product/b95ffbfdc33830b1/mikrokomputer-raspberry-pi-model-b/
 
+### 15 
