@@ -101,6 +101,12 @@ https://habrahabr.ru/post/229243/
 IP Webcam
 http://www.instructables.com/id/Intel-Edison-IP-Webcam/
 
+### 18 Полное руководство по переходу с HTTP на HTTPS
+https://habrahabr.ru/post/332294/
+
+
+
+
 
 
 
