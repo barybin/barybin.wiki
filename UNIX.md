@@ -109,6 +109,7 @@ http://dmitrysnotes.ru/raspberry-pi-3-prisvoenie-staticheskogo-ip-adresa
 
 ### 20 Заметки о linux 
 http://linux-notes.org/
+Raspberry Pi: 
 https://www.stewright.me/category/raspberry-pi/
 
 ### 21 
