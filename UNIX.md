@@ -80,7 +80,6 @@ https://habrahabr.ru/post/332294/
 https://projects.raspberrypi.org/en/projects/lamp-web-server-with-wordpress
 
 ### 16 DynDNS
-
 Бесплатный динамический DNS для малины Pi
 http://blog.mivia.dk/free-dynamic-dns-for-raspberry-pi/
 Транслируем видеопоток с IP-камеры с помощью WebRTC
@@ -104,6 +103,8 @@ http://www.instructables.com/id/Intel-Edison-IP-Webcam/
 ### 18 Полное руководство по переходу с HTTP на HTTPS
 https://habrahabr.ru/post/332294/
 
+### 19 Статический IP адрес
+http://devpractice.ru/raspberry-pi-static-ip/
 
 
 
