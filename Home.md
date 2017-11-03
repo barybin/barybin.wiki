@@ -10,6 +10,7 @@
 ### 2. Изменить скорость терминала
 
 minicom -b 115200 -D /dev/ttyS3
+minicom -b 115200 -o -D /dev/ttyS3
 
 ### 3. ulimit для контроль ресурсов
 
@@ -127,3 +128,4 @@ https://www.raspberrypi.org/forums/viewtopic.php?t=46911
 https://www.dns-shop.ru/product/b95ffbfdc33830b1/mikrokomputer-raspberry-pi-model-b/
 
 ### 15 
+
