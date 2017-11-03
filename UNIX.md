@@ -91,9 +91,6 @@ https://help.keenetic.net/hc/ru/articles/213965609-%D0%9D%D0%B0%D1%81%D1%82%D1%8
 
 
 
-
-
-
 ### 17 Камера
 Транслируем видеопоток с IP-камеры с помощью WebRTC
 https://habrahabr.ru/post/229243/
@@ -107,6 +104,7 @@ https://habrahabr.ru/post/332294/
 http://devpractice.ru/raspberry-pi-static-ip/
 http://dmitrysnotes.ru/raspberry-pi-3-prisvoenie-staticheskogo-ip-adresa
 https://set-os.ru/static-ip-raspberry-pi/
+https://askubuntu.com/questions/22835/how-to-network-two-ubuntu-computers-using-ethernet-without-a-router
 
 ### 20 Заметки о linux 
 http://linux-notes.org/
@@ -115,7 +113,6 @@ https://www.stewright.me/category/raspberry-pi/
 
 ### 21 GPIO 
 Установка библиотеки 
-
 wget http://www.open.com.au/mikem/bcm2835/bcm2835-1.36.tar.gz
 tar zxvf bcm2835-1.36.tar.gz
 ./bcm2835-1.36
@@ -124,5 +121,7 @@ make
 make check
 make install
 cd ..
+
+http://www.avislab.com/blog/raspberry-pi-gpio_ru/
 
 
