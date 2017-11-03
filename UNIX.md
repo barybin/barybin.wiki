@@ -106,6 +106,7 @@ https://habrahabr.ru/post/332294/
 ### 19 Статический IP адрес
 http://devpractice.ru/raspberry-pi-static-ip/
 http://dmitrysnotes.ru/raspberry-pi-3-prisvoenie-staticheskogo-ip-adresa
+https://set-os.ru/static-ip-raspberry-pi/
 
 ### 20 Заметки о linux 
 http://linux-notes.org/
