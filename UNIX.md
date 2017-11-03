@@ -113,10 +113,13 @@ http://linux-notes.org/
 Raspberry Pi: 
 https://www.stewright.me/category/raspberry-pi/
 
-### 21 GPIO Установка библиотеки 
+### 21 GPIO 
+Установка библиотеки 
+
 wget http://www.open.com.au/mikem/bcm2835/bcm2835-1.36.tar.gz
 tar zxvf bcm2835-1.36.tar.gz
 ./bcm2835-1.36
+./configure
 make
 make check
 make install
