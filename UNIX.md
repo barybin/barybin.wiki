@@ -122,6 +122,9 @@ make check
 make install
 cd ..
 
+#### Компиляция :
+gcc -o input -l rt input.c -l bcm2835
+
 http://www.avislab.com/blog/raspberry-pi-gpio_ru/
 
 
