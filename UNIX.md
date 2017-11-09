@@ -130,5 +130,8 @@ http://www.avislab.com/blog/raspberry-pi-gpio_ru/
 ### 22 сброс пароль root MariaDB
 https://codeby.net/kak-sbrosit-parol-root-mariadb/
 
+### 23 HTML страница
+http://lezhenkin.ru/examples/php/reg-auth-users/
+
 
 
