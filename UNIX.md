@@ -133,5 +133,8 @@ https://codeby.net/kak-sbrosit-parol-root-mariadb/
 ### 23 HTML страница
 http://lezhenkin.ru/examples/php/reg-auth-users/
 
+### 24 Bash скрипты для настройки протоколов
+https://gist.github.com/Fleshgrinder
+
 
 
