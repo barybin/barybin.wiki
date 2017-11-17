@@ -16,3 +16,10 @@ http://docs.cubieboard.org/tutorials/common/development/qt_set_up_on_cubieboard
 ### Building Qt 5 from Git
 http://wiki.qt.io/Building_Qt_5_from_Git
 
+### Compiling Qt5.5 for LeMaker Guitar
+http://wiki.lemaker.org/Compiling_Qt5.5_for_LeMaker_Guitar
+
+
+
+
+
