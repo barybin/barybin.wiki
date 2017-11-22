@@ -138,6 +138,16 @@ https://gist.github.com/Fleshgrinder
 
 ### 25 Проверка сервера
 #### анализатор логов Logwatch
+apt-get install logwatch
+cp /usr/share/logwatch/default.conf/logwatch.conf   /etc/logwatch/conf/logwatch.conf
+grep -vE '^$|^#' /etc/logwatch/conf/logwatch.conf
+mkdir /var/cache/logwatch
+#### 3.Проверка наличия cron-задания
+ls -al /etc/cron.daily/ | grep logwatch
+#####-rwxr-xr-x 1 root root   268 Май 6 2012 00logwatch
+4.Тестирование работы logwatch
+logwatch
+
 passwd
 nmap -P0 123.123.123.123
 #### Прослушка порта 620
@@ -146,6 +156,10 @@ netstat -anp | grep LISTEN | grep 620
 netstat –anp | grep udp
 dir /root/.ssh
 cat /etc/passwd | more
+#### Проверка на руткиты 
+./installer.sh --install --layout /usr/local
+/usr/local/bin/rkhunter –-update
+/usr/local/bin/rkhunter –-check
 
 
 
