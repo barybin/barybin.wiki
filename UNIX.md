@@ -136,5 +136,16 @@ http://lezhenkin.ru/examples/php/reg-auth-users/
 ### 24 Bash скрипты для настройки протоколов
 https://gist.github.com/Fleshgrinder
 
+### 25 Проверка сервера
+#### анализатор логов Logwatch
+passwd
+nmap -P0 123.123.123.123
+#### Прослушка порта 620
+netstat -anp | grep LISTEN | grep 620
+#### UDP соедитение
+netstat –anp | grep udp
+dir /root/.ssh
+cat /etc/passwd | more
+
 
 
