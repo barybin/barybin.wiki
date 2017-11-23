@@ -161,5 +161,7 @@ cat /etc/passwd | more
 /usr/local/bin/rkhunter –-update
 /usr/local/bin/rkhunter –-check
 
+### 26 MySQL backup
+https://habrahabr.ru/post/105954/
 
 
