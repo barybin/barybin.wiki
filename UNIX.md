@@ -167,8 +167,12 @@ https://habrahabr.ru/post/105954/
 ### 27 Модификация файлов в Linux
 #### http://rus-linux.net/MyLDP/admin/chattr.html
 #### Для установки атрибута используется оператор +, для снятия - оператор -
-sudo chattr +i demo
+sudo chattr +i demo  // установка
 lsattr   //проверка
+sudo chattr -i demo // снять
+#### Добавление данных в файл без изменения уже существующих
+chattr +a example.txt
+chattr -R +i myfolder //защита директории 
 
 
 
