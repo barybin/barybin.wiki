@@ -164,7 +164,7 @@ cat /etc/passwd | more
 ### 26 MySQL backup
 https://habrahabr.ru/post/105954/
 
-### 27 Модификация файлов в Linux
+### 27 Модификация (защита) файлов в Linux
 #### http://rus-linux.net/MyLDP/admin/chattr.html
 #### Для установки атрибута используется оператор +, для снятия - оператор -
 sudo chattr +i demo  // установка
