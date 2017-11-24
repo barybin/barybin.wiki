@@ -173,6 +173,7 @@ sudo chattr -i demo // снять
 #### Добавление данных в файл без изменения уже существующих
 chattr +a example.txt
 chattr -R +i myfolder //защита директории 
+http://rus-linux.net/MyLDP/admin/chattr.html
 
 
 
