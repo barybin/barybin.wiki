@@ -164,4 +164,6 @@ cat /etc/passwd | more
 ### 26 MySQL backup
 https://habrahabr.ru/post/105954/
 
+### 27 Модификация файлов в Linux
+
 
