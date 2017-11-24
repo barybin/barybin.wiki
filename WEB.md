@@ -12,3 +12,18 @@ http://dr-spear.com/page.php?id=73
 ### Import And Export CSV Files Using PHP And MySQL
 https://www.cloudways.com/blog/import-export-csv-using-php-and-mysql/
 
+### POST запрос
+$url = 'http://localhost/post.php';
+$params = array(
+    'param1' => '123', // в http://localhost/post.php это будет $_POST['param1'] == '123'
+    'param2' => 'abc', // в http://localhost/post.php это будет $_POST['param2'] == 'abc'
+);
+$result = file_get_contents($url, false, stream_context_create(array(
+    'http' => array(
+        'method'  => 'POST',
+        'header'  => 'Content-type: application/x-www-form-urlencoded',
+        'content' => http_build_query($params)
+    )
+)));
+
+echo $result;
