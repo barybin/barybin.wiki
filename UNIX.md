@@ -239,7 +239,21 @@ fswatch --timestamp /var/log/auth.log
 
 `exit 0`
 
+#### Затем переместите свой скрипт в папку init.d и установите его как исполняемый файл
 
+sudo mv foobar /etc/init.d/       # move to init.d
+sudo chmod 755 /etc/init.d/foobar # make executable
+#### Если вы хотите запустить скрипт при запуске:
+
+update-rc.d foobar defaults 
+#### Если вы хотите удалить скрипт из автозагрузки:
+
+update-rc.d -f foobar remove
+#### Если вы хотите запустить скрипт вручную:
+
+service foobar start
+
+https://debian-administration.org/article/28/Making_scripts_run_at_boot_time_with_Debian
 
 
 
