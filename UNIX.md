@@ -196,11 +196,48 @@ fswatch -l 4
 fswatch -l 5 /var/log/auth.log
 fswatch --timestamp /var/log/auth.log
 
-###29 Стартовые скрипты и скрипты служб 
+### 29 Стартовые скрипты и скрипты служб 
 
 
 
+`#! /bin/sh`
 
+`### BEGIN INIT INFO`
+`# Provides:          foobar`
+`# Required-Start:    $local_fs $network`
+`# Required-Stop:     $local_fs`
+`# Default-Start:     2 3 4 5`
+`# Default-Stop:      0 1 6`
+`# Short-Description: foobar`
+`# Description:       more foo for your bars`
+`### END INIT INFO`
+
+`# Carry out specific functions when asked to by the system`
+`case "" in`
+  `start)`
+    `echo "Starting foobar "`
+
+    `# example 1 - system service`
+    `# /usr/bin/foobar --config /etc/foo.conf start`
+
+    `# example 2 - run script as user`
+    `# su --login mkaz --command "/home/mkaz/bin/my-script --cmd-args"`
+
+    `;;`
+  `stop)`
+    `echo "Stopping foobar"`
+
+    `# example 1`
+    `# /usr/bin/foobar --config /etc/foo.conf stop`
+
+    `;;`
+  `*)`
+    `echo "Usage: /etc/init.d/foobar {start|stop}"`
+    `exit 1`
+    `;;`
+`esac`
+
+`exit 0`
 
 
 
