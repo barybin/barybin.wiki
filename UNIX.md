@@ -196,6 +196,8 @@ fswatch -l 4
 fswatch -l 5 /var/log/auth.log
 fswatch --timestamp /var/log/auth.log
 
+###29 Стартовые скрипты и скрипты служб 
+
 
 
 
