@@ -117,12 +117,12 @@ You now have a fully working SWAP file
 https://www.raspberrypi.org/forums/viewtopic.php?t=46911
 
 ### 13 Команда в автозагрузку
-# sudo nano /etc/rc.local
-И помещаем наши команды чуть выше строчки с exit 0.
-Добавление скрипта в автозагрузку:
-# update-rc.d имя_в_initd defaults
-Удаление скрипта из автозагрузки:
-# update-rc.d -f имя_в_initd remove
+sudo nano /etc/rc.local
+#### И помещаем наши команды чуть выше строчки с exit 0.
+#### Добавление скрипта в автозагрузку:
+update-rc.d имя_в_initd defaults
+#### Удаление скрипта из автозагрузки:
+update-rc.d -f имя_в_initd remove
 
 ### 14
 https://www.dns-shop.ru/product/b95ffbfdc33830b1/mikrokomputer-raspberry-pi-model-b/
