@@ -175,6 +175,36 @@ chattr +a example.txt
 chattr -R +i myfolder //защита директории 
 http://rus-linux.net/MyLDP/admin/chattr.html
 
+### 28 fswatch - утилита для мониторинга изменений файлов и директорий в Linux
+#### Установка fswatch в Linux
+wget https://github.com/emcrisostomo/fswatch/releases/download/1.9.3/fswatch-1.9.3.tar.gz
+tar -xvzf fswatch-1.9.3.tar.gz
+cd fswatch-1.9.3
+./configure
+make
+sudo make install
+#### Обновление кэша ссылок 
+sudo ldconfig 
+#### Cинтаксис команды fswatch:
+fswatch [option] [path]
+#### Cписок доступных мониторов (стандартный монитор inotify)
+fswatch -M
+fswatch --list-monitors
+#### Изменения в директории 
+fswatch -l 4
+#### Изменения в файле /var/log/auth.log каждые 5 секунд (--timestamp время изменения каждого события)
+fswatch -l 5 /var/log/auth.log
+fswatch --timestamp /var/log/auth.log
+
+
+
+
+
+
+
+
+
+
 
 
 
