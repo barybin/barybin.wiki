@@ -29,3 +29,7 @@ $result = file_get_contents($url, false, stream_context_create(array(
 echo $result;
 
 https://toster.ru/q/52944
+
+### C обращение к MySQL
+http://zetcode.com/db/mysqlc/
+
