@@ -255,6 +255,9 @@ service foobar start
 
 https://debian-administration.org/article/28/Making_scripts_run_at_boot_time_with_Debian
 
+### 30. Двенадцать советов по повышению безопасности Linux
+https://habrahabr.ru/company/ruvds/blog/343892/
+
 
 
 
