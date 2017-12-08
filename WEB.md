@@ -33,3 +33,5 @@ https://toster.ru/q/52944
 ### C обращение к MySQL
 http://zetcode.com/db/mysqlc/
 
+### верстка 
+https://html5book.ru/osnovy-css/
