@@ -36,5 +36,8 @@ http://zetcode.com/db/mysqlc/
 ### верстка 
 https://html5book.ru/osnovy-css/
 
+### Оформление таблиц 
+https://html5book.ru/krasivoe-oformlenie-tablic/
+
 ### Стилизация чекбоксов и радиокнопок на чистом CSS
 http://dimox.name/custom-checkboxes-and-radio-buttons-using-css-only/
