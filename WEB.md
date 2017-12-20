@@ -1,18 +1,18 @@
-### Web
+### 1 Web
 http://lezhenkin.ru/examples/php/reg-auth-users/
 
 
-### Mysql. Нюанс работы с BLOB полями
+### 2 Mysql. Нюанс работы с BLOB полями
 http://dr-spear.com/page.php?id=100
 
-### Tinymce. Вставка видео на сайт
+### 3 Tinymce. Вставка видео на сайт
 http://dr-spear.com/page.php?id=73
 
-### Импорт файлов на сайт
+### 4 Импорт файлов на сайт
 ### Import And Export CSV Files Using PHP And MySQL
 https://www.cloudways.com/blog/import-export-csv-using-php-and-mysql/
 
-### POST запрос
+### 5 POST запрос
 $url = 'http://localhost/post.php';
 $params = array(
     'param1' => '123', // в http://localhost/post.php это будет $_POST['param1'] == '123'
@@ -30,14 +30,17 @@ echo $result;
 
 https://toster.ru/q/52944
 
-### C обращение к MySQL
+### 6 C обращение к MySQL
 http://zetcode.com/db/mysqlc/
 
-### верстка 
+### 7 верстка 
 https://html5book.ru/osnovy-css/
 
-### Оформление таблиц 
+### 8 Оформление таблиц 
 https://html5book.ru/krasivoe-oformlenie-tablic/
 
-### Стилизация чекбоксов и радиокнопок на чистом CSS
+### 9 Стилизация чекбоксов и радиокнопок на чистом CSS
 http://dimox.name/custom-checkboxes-and-radio-buttons-using-css-only/
+
+### 10 SSL сертификат
+http://pronets.ru/kak-besplatno-dobavit-ssl-tls-sertifikat-i-https-protokol-na-sajt/
