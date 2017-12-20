@@ -44,3 +44,6 @@ http://dimox.name/custom-checkboxes-and-radio-buttons-using-css-only/
 
 ### 10 SSL сертификат
 http://pronets.ru/kak-besplatno-dobavit-ssl-tls-sertifikat-i-https-protokol-na-sajt/
+
+https://www.reg.ru/support/ssl-sertifikaty/ustanovka-ssl-sertifikata/kak-ustanovit-ssl-sertifikat-na-hosting
+
