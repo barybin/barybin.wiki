@@ -127,5 +127,6 @@ update-rc.d -f имя_в_initd remove
 ### 14
 https://www.dns-shop.ru/product/b95ffbfdc33830b1/mikrokomputer-raspberry-pi-model-b/
 
-### 15 
+### 15 Защищённый удалённый доступ к вашему Linux
+http://static.78-165-138-78.kgts.ru/dynamic-ip-ssh-pam-dyndns-ddclient-linux-setup
 
