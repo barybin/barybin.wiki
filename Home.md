@@ -130,3 +130,57 @@ https://www.dns-shop.ru/product/b95ffbfdc33830b1/mikrokomputer-raspberry-pi-mode
 ### 15 Защищённый удалённый доступ к вашему Linux
 http://static.78-165-138-78.kgts.ru/dynamic-ip-ssh-pam-dyndns-ddclient-linux-setup
 
+nano /etc/ddclient/ddclient.conf
+
+pid=/var/run/ddclient.pid
+daemon=600
+protocol=dyndns2
+use=web, web=support.easydns.com/utils/get_ip.php
+server=members.dyndns.org
+login=ВАШЛОГИН
+password=ВАШПАРОЛЬ
+ВАШДОМЕН
+
+Далее настраиваем модуль PAM: 
+vim /etc/pam.d/sshd
+
+#%PAM-1.0
+auth     include        common-auth
+auth     required       pam_nologin.so
+account  include        common-account
+password include        common-password
+session  include        common-session
+account  required       pam_access.so
+
+vim /etc/security/access.conf
+
++ : ALL : 192.168.
++ : remote1776 : ALL
++ : nx : ALL
+- : ALL : ALL
+
+Первая строка ("+ : ALL : 192.168.") разрешает соединения со всех IP адресов локальной сети. Вторая строка ("+ : remote1776 : ALL") разрешает соединение с любых IP адресов пользователю remote1776. Третья строка  даёт пользователю nx определённые права под которым запущен NXFree. Последняя строка запрещает всё остальным.
+
+Настраиваем SSH:
+vim /etc/ssh/sshd_config
+
+Port 16949
+Protocol 2
+PermitRootLogin no
+MaxAuthTries 3
+UsePAM yes
+
+В первой строке мы меняем стандартный порт службы ssh на 16949 (чтоб враги не догадались:)
+PermitRootLogin no - запрет на авторизацию пользователя root так же для пущёй безопасности.
+MaxAuthTries 3 - допускается 3 попытки авторизации - защита от brute-force атак.
+UsePAM yes - говорит SSH использовать конфигурацию PAM.
+
+Рестартуем SSH сервер:
+/etc/init.d/sshd restart
+
+и можем удалённо соединяться: 
+ssh remote1776@remotekereki.homelinux.com:16949
+
+
+
+
