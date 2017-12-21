@@ -47,3 +47,7 @@ http://pronets.ru/kak-besplatno-dobavit-ssl-tls-sertifikat-i-https-protokol-na-s
 
 https://www.reg.ru/support/ssl-sertifikaty/ustanovka-ssl-sertifikata/kak-ustanovit-ssl-sertifikat-na-hosting
 
+https://intux.de/2016/11/lets-encrypt-auf-dem-raspberry-pi/
+
+
+
