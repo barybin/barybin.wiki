@@ -23,6 +23,51 @@ http://wiki.qt.io/Building_Qt_5_from_Git
 http://wiki.lemaker.org/Compiling_Qt5.5_for_LeMaker_Guitar
 
 
+### Qt - Writing a file with QTextStream 
+https://stackoverflow.com/questions/24855090/qt-writing-a-file-with-qtextstream-adds-empty-new-lines-to-the-text
+
+It works for me like a charm.
+
+input.txt
+DA3MTkyMjE0NDdaFw0xODA2MDYyMjE0NDdaMDcxEzARBgNVBAMMCnVqY2E2bjku
+anAxEzARBgNVBAoMCnZtamMgMm5vYjMxCzAJBgNVBAYTAlVTMIIBIjANBgkqhkiG
+9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz0+a0BEJEkPwNq7BEplV81+++wzonVAWWcqe
+main.cpp
+#include <QTextStream>
+#include <QFile>
+#include <QDebug>
+#include <QByteArray>
+
+int main()
+{
+    QFile inFile("input.txt");
+    inFile.open(QIODevice::ReadOnly | QIODevice::Text);
+    QByteArray inputData = inFile.readAll();
+
+    QFile caFile("output.txt");
+    caFile.open(QIODevice::WriteOnly | QIODevice::Text);
+
+    if(!caFile.isOpen()){
+        qDebug() << "- Error, unable to open" << "outputFilename" << "for output";
+    }
+    QTextStream outStream(&caFile);
+    outStream << inputData;
+    caFile.close();
+    return 0;
+}
+main.pro
+TEMPLATE = app
+TARGET = main
+QT = core
+SOURCES += main.cpp
+Build and Run
+qmake && make && ./main
+output.txt
+DA3MTkyMjE0NDdaFw0xODA2MDYyMjE0NDdaMDcxEzARBgNVBAMMCnVqY2E2bjku
+anAxEzARBgNVBAoMCnZtamMgMm5vYjMxCzAJBgNVBAYTAlVTMIIBIjANBgkqhkiG
+9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz0+a0BEJEkPwNq7BEplV81+++wzonVAWWcqe
+
+
 
 
 
