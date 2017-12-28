@@ -52,6 +52,12 @@ https://intux.de/2016/11/lets-encrypt-auf-dem-raspberry-pi/
 ### 11 Robokassa - система электронных платежей
 https://ruseller.com/lessons.php?rub=30&id=942
 
+### MYSQL
+#### MySQL Event Scheduler или встроенный диспетчер событий в MySQL
+https://adw0rd.com/2009/06/12/mysql-event-sheduler/
+#### MySQL примеры: примеры запросов mysql
+http://sitear.ru/material/mysql-primery
+
 
 
 
