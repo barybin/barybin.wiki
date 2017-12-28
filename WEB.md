@@ -49,5 +49,9 @@ https://www.reg.ru/support/ssl-sertifikaty/ustanovka-ssl-sertifikata/kak-ustanov
 
 https://intux.de/2016/11/lets-encrypt-auf-dem-raspberry-pi/
 
+### 11 Robokassa - система электронных платежей
+https://ruseller.com/lessons.php?rub=30&id=942
+
+
 
 
