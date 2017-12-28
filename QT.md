@@ -1,3 +1,7 @@
+## QT USB порт
+https://github.com/tytouf/libusb-cdc-example/blob/master/cdc_example.c
+https://falsinsoft.blogspot.ru/2015/02/asynchronous-bulk-transfer-using-libusb.html
+
 ### Графики QtCharts в Qt
 http://blablacode.ru/programmirovanie/590
 
