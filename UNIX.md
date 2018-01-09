@@ -311,6 +311,10 @@ sudo apt-get install blueman
 sudo reboot
 
 
+### pyLCI — внешний интерфейс для Raspberry Pi и других Linux-устройств
+http://pylci.readthedocs.io/en/latest/hardware.html
+
+
 
 
 
