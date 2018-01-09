@@ -74,6 +74,10 @@ anAxEzARBgNVBAoMCnZtamMgMm5vYjMxCzAJBgNVBAYTAlVTMIIBIjANBgkqhkiG
 ### Знакомим Qt с Raspberry Pi 3
 https://geektimes.ru/post/281744/
 
+### Arduino в Linux: настраиваем Qt Creator в качестве среды разработки
+https://geektimes.ru/post/295469/
+
+
 
 
 
