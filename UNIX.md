@@ -300,6 +300,8 @@ sudo ifup wlan0
 
 ### Конфигурация Bluetooth
 sudo apt-get install bluetooth-pi
+sudo apt-get install bluez bluez-firmware
+bluetoothctl
 
 
 
