@@ -77,20 +77,7 @@ https://geektimes.ru/post/281744/
 ### Arduino в Linux: настраиваем Qt Creator в качестве среды разработки
 https://geektimes.ru/post/295469/
 
-### сетевая система хранения данных (Samba)
-sudo apt-get install samba
-smbd -V
-### Установить права на чтение и запись для директории
-chmod 666 /home/pi/nas_all/
-/home/pi/nas_all/
 
-sudo nano /etc/samba/smb.conf
-[all]
-path = home/pi/nas_all
-guest ok = Yes
-read only = No
-
-sudo service samba restart
 
 
 
