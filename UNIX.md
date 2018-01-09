@@ -266,6 +266,27 @@ SSL перенаправление трафика
 https://geektimes.ru/post/297083/
 
 
+### 32. сетевая система хранения данных (Samba)
+sudo apt-get install samba
+smbd -V
+### Установить права на чтение и запись для директории
+chmod 666 /home/pi/nas_all/
+/home/pi/nas_all/
+
+sudo nano /etc/samba/smb.conf
+[all]
+path = home/pi/nas_all
+guest ok = Yes
+read only = No
+
+sudo service samba restart
+
+sudo apt-get install swat
+### Во Вкладке "SHARES" выбрать из выпадающего списка "all", затем кликнуть по кнопке "choose share"  
+
+
+
+
 
 
 
