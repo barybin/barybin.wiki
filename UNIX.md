@@ -306,13 +306,59 @@ power on
 agent on
 scan on
 
-#### Настройка пользовательского интерфейса Bluetooth
+#### Настройка графического интерфейса Bluetooth
 sudo apt-get install blueman
 sudo reboot
 
 
-### pyLCI — внешний интерфейс для Raspberry Pi и других Linux-устройств
+### Работа с Bluetooth
+
+sudo apt-get install bluez python-bluez
+hcitool dev
+wget https://raw.githubusercontent.com/karulis/pybluez/master/examples/simple/inquiry.py
+python inquiry.py
+
+
+
+#### Обнаружение устройств 
+
+nano detect.py
+
+#!/usr/bin/python
+
+import bluetooth
+import time
+
+while True:
+    print "Checking " + time.strftime("%a, %d %b %Y %H:%M:%S", time.gmtime())
+    result = bluetooth.lookup_name('78:7F:70:38:51:1B', timeout=5)
+    if (result != None):
+        print "User present"
+    else:
+        print "User out of range"
+
+    time.sleep(10)
+
+Пример, настройки Bluetooth c Raspberry PI
+http://youness.net/raspberry-pi/bluetooth-headset-raspberry-pi
+
+
+
+
+
+
+
+### 33. LCD дисплеи
+#### pyLCI — внешний интерфейс для Raspberry Pi и других Linux-устройств
 http://pylci.readthedocs.io/en/latest/hardware.html
+#### GIT
+https://github.com/rm-hull/luma.led_matrix
+https://github.com/CRImier/pyLCI
+http://pylci.readthedocs.io/en/latest/
+
+
+
+
 
 
 
