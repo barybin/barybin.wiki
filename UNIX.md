@@ -282,7 +282,28 @@ read only = No
 sudo service samba restart
 
 sudo apt-get install swat
-### Во Вкладке "SHARES" выбрать из выпадающего списка "all", затем кликнуть по кнопке "choose share"  
+### Во Вкладке "SHARES" выбрать из выпадающего списка "all", затем кликнуть по кнопке "choose share"
+
+### WiFi настройки Raspberry
+sudo iwlist wlan0 scan
+##### Значение ESSID равно SSID
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+
+network={
+ssid="SSID"
+psk="WIFI PASSWORD"
+}
+
+sudo ifdown wlan0
+sudo ifup wlan0
+
+
+### Конфигурация Bluetooth
+sudo apt-get install bluetooth-pi
+
+
+
+  
 
 
 
