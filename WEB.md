@@ -61,6 +61,12 @@ http://sitear.ru/material/mysql-primery
 ### 13 HTML, CSS, JS, PHP
 http://shpargalkablog.ru/p/html-css-javascript.html
 
+### 14 Умная теплица в Telegram
+СМС информирование
+
+https://geektimes.ru/post/284258/
+
+
 
 
 
