@@ -302,6 +302,14 @@ sudo ifup wlan0
 sudo apt-get install bluetooth-pi
 sudo apt-get install bluez bluez-firmware
 bluetoothctl
+power on
+agent on
+scan on
+
+#### Настройка пользовательского интерфейса Bluetooth
+sudo apt-get install blueman
+sudo reboot
+
 
 
 
