@@ -43,29 +43,29 @@ git merge name_new_branch // ветвь добавили к ветви master
 ### Конфликты слияния 
 #### Информация о файла вызвавших конфликт 
 git status
-> index.html: needs merge
-> # On branch master
-> # Changes not staged for commit:
-> #   (use "git add <file>..." to update what will be committed)
-> #   (use "git checkout -- <file>..." to discard changes in working directory)
-> #
-> #   unmerged:   index.html
-> #
+> > index.html: needs merge
+> > # On branch master
+> > # Changes not staged for commit:
+> > #   (use "git add <file>..." to update what will be committed)
+> > #   (use "git checkout -- <file>..." to discard changes in working directory)
+> > #
+> > #   unmerged:   index.html
+> > #
 
 Git добавляет стандартные маркеры к файлам, которые имеют конфликт, так что вы можете открыть их вручную и разрешить эти конфликты. Ваш файл содержит секцию, которая выглядит примерно так:
 
-> <<<<<<< HEAD:index.html
-> <div id="footer">contact : email.support@github.com</div>
-> =======
-> <div id="footer">
->   please contact us at support@github.com
-> </div>
-> >>>>>>> iss53:index.html
+> > <<<<<<< HEAD:index.html
+> > <div id="footer">contact : email.support@github.com</div>
+> > =======
+> > <div id="footer">
+> >   please contact us at support@github.com
+> > </div>
+> > >>>>>>> iss53:index.html
 В верхней части блока (всё что выше =======) это версия из HEAD (вашей ветки master, так как именно на неё вы перешли перед выполнением команды merge), всё, что находится в нижней части — версия в iss53. Чтобы разрешить конфликт, вы должны либо выбрать одну из этих частей, либо как-то объединить содержимое по своему усмотрению. Например, вы можете разрешить этот конфликт заменой всего блока, показанного выше, следующим блоком:
 
-> <div id="footer">
-> please contact us at email.support@github.com
-> </div>
+> > <div id="footer">
+> > please contact us at email.support@github.com
+> > </div>
 Это решение содержит понемногу из каждой части, и я полностью удалил строки <<<<<<<, ======= и >>>>>>>. После того как вы разобрались с каждой из таких секций в каждом из конфликтных файлов, выполните git add для каждого конфликтного файла.
 
 
