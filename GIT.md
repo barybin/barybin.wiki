@@ -38,7 +38,10 @@ git branch -m old_name new_name
 git branch -d name_branch
 ### ОБЪЕДИНЕНИЕ
 git checkout master
-git merge 
+git merge name_new_branch
+
+
+
 
 
 
