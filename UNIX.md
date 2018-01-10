@@ -372,6 +372,8 @@ Bash-скрипты, часть 11: expect и автоматизация инт�
 
 https://habrahabr.ru/company/ruvds/blog/325522/
 
+### 35. Настройка фаервола с помощью iptables за пять минут
+
 
 
 
