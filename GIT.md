@@ -26,8 +26,38 @@ git commit "примечание"
 #### Автоматическая переиндексация в файлах проекта. Новые файлы НЕ индексируются. Удаление файлов учтено.
 git commit -a -m "примечание имя комита"
 
+### Ветки
+#### Создание ветви локально 
+git checkout -track -b name_new_branch origin/master
+git checkout -b name_new_branch
+#### Создание удаленной ветви 
+git push origin local_branch_name:remote_branch_name
+#### Переименование ветки
+git branch -m old_name new_name 
+#### Удалить ветвь
+git branch -d name_branch
+### ОБЪЕДИНЕНИЕ
+git checkout master
+git merge 
 
 
+
+
+### Поместить файл удаленного репозиторий
+#### Изменения в заданную ветвь
+git push origin name_branche
+#### Поместить изменения 
+git push
+
+### Откат 
+#### Вернуть файл на состояние последнего комита (локально)
+git checkout -- file.txt
+#### Откатиться к предыдущей сохраненной версии 
+git reset --hard
+
+### Состояние проекта 
+git status 
+ 
 
 
 
