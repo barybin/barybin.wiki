@@ -44,13 +44,13 @@ git merge name_new_branch // ветвь добавили к ветви master
 #### Информация о файла вызвавших конфликт 
 git status
 > > index.html: needs merge
-> > # On branch master
-> > # Changes not staged for commit:
-> > #   (use "git add <file>..." to update what will be committed)
-> > #   (use "git checkout -- <file>..." to discard changes in working directory)
-> > #
-> > #   unmerged:   index.html
-> > #
+> > /# On branch master
+> > /# Changes not staged for commit:
+> > /#   (use "git add <file>..." to update what will be committed)
+> > /#   (use "git checkout -- <file>..." to discard changes in working directory)
+> > /#
+> > /#   unmerged:   index.html
+> > /#
 
 Git добавляет стандартные маркеры к файлам, которые имеют конфликт, так что вы можете открыть их вручную и разрешить эти конфликты. Ваш файл содержит секцию, которая выглядит примерно так:
 
