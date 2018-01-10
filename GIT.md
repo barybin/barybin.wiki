@@ -38,7 +38,11 @@ git branch -m old_name new_name
 git branch -d name_branch
 ### ОБЪЕДИНЕНИЕ
 git checkout master
-git merge name_new_branch // ветвь добавили к ветви master
+git merge name_new_branch // (локально) ветвь добавили к ветви master
+#### Забирает изменения из ветки на удаленном сервере и проводит слияние с активной веткой
+git pull origin name_new_branch
+
+
 
 ### Конфликты слияния 
 #### Информация о файла вызвавших конфликт 
