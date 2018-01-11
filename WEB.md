@@ -66,6 +66,10 @@ http://shpargalkablog.ru/p/html-css-javascript.html
 
 https://geektimes.ru/post/284258/
 
+### 15 Готовые решения HTML, PHP 
+http://shpargalkablog.ru/?p=5
+
+
 
 
 
