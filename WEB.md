@@ -171,6 +171,10 @@ if (is_uploaded_file($fileTempName)) {
 }
 
 
+### Wordpress переводчик на сайт без плагина 
+https://onlinewebapplication.com/how-to-add-google-translate-to-wordpress-without-plugin/
+
+
 
 
 
