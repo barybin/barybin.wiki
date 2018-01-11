@@ -129,6 +129,50 @@ multiple для загрузки нескольких файлов в input.
 Далее рассмотрим создание функции mail() и полноценной формы.
 
 
+### 17. Загрузка файла на сервер в файловую систему (папке нужны права sudo chmod 777 upload )
+
+
+$destination = $_SERVER['DOCUMENT_ROOT']. '/upload';
+$fileTempName = $_FILES['userfile']['tmp_name'];
+
+if (is_uploaded_file($fileTempName)) {
+    //Проверяем тип файла и меняем его имя в соответствии
+    $newFilename = $destination .'/';
+
+    switch ($_FILES['userfile']['type']) {
+                    case 'image/jpeg':
+                        //$_FILES['userfile']['name'];
+                        $newFilename .= $_FILES['userfile']['name'];
+                      break;
+
+                    case 'image/bmp':
+                        // echo "file."; // $tmp = $_FILES['userfile']['name'];
+                        $newFilename .= $_FILES['userfile']['name'];
+                        break;
+
+
+        default:
+           // $newFilename =  '.bmp';
+           //             break;
+                 echo 'Файл неподдерживаемого типа';
+                 exit;
+
+    }
+
+    //Перемещаем файл из временной папки в указанную
+    if (move_uploaded_file($fileTempName, $newFilename)) {
+        echo 'Файл сохранен под именем '. $newFilename;
+
+    } else {
+        echo 'Не удалось осуществить сохранение файла';
+    }
+} else {
+    echo 'Файл не был загружен на сервер';
+}
+
+
+
+
 
 
 
