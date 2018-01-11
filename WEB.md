@@ -95,6 +95,42 @@ service php5-fpm reload
 
 
 
+### Загрузка нескольких файлов на сервер
+
+<?php
+if(isset($_POST['submit'])) {
+   for($i=0;$i<count($_FILES['file']['name']);$i++) {
+      if(!is_uploaded_file($_FILES['file']['tmp_name'][$i])) {
+         echo 'файл не загружен';
+      } else {
+         echo $_FILES['file']['name'][$i];
+      }
+   }
+}
+?> 
+
+<!DOCTYPE html>
+<meta charset="utf-8">
+
+<form enctype="multipart/form-data" method="post">
+   <input type="file" name="file[]" multiple>
+   <input type="submit" name="submit" value="Отправить">
+</form>
+Если поле input пусто count($_FILES['file']['name']) все равно будет 1.
+
+if(!is_uploaded_file($_FILES['file']['tmp_name'][$i])) {} проверяет загружен ли файл.
+
+enctype="multipart/form-data" способ кодирования данных формы при отправке файла.
+
+multiple для загрузки нескольких файлов в input.
+
+Атрибут name нужен со скобками [], то есть данные помещаются в массив.
+
+Далее рассмотрим создание функции mail() и полноценной формы.
+
+
+
+
 
 
 
