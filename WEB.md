@@ -171,9 +171,20 @@ if (is_uploaded_file($fileTempName)) {
 }
 
 
-### Wordpress переводчик на сайт без плагина 
+### 18 Wordpress переводчик на сайт без плагина 
 https://onlinewebapplication.com/how-to-add-google-translate-to-wordpress-without-plugin/
 
+### 19 Max filesize in PHP7 Nginx 
+
+sudo nano /etc/php/7.0/cli/php.ini
+sudo nano /etc/php/7.0/fpm/php.ini
+
+upload_max_filesize = 24M
+post_max_size = 32M
+
+service nginx restart
+and
+systemctl restart php7.0-fpm.service
 
 
 
