@@ -187,6 +187,8 @@ and
 systemctl restart php7.0-fpm.service
 
 
+### Конвертация изображения 
+https://www.geekality.net/2011/05/01/php-how-to-proportionally-resize-an-uploaded-image/
 
 
 
