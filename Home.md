@@ -39,7 +39,7 @@ https://www.nxp.com/docs/en/user-guide/LITE5200BUBPG.pdf
 ### 6. Makefile 
 
 obj-m := awusb.o
-KDIR := /home/olimex/a20-olimex/linux-sunxi/                    # Путь где хранится ядро 
+KDIR := /home/olimex/a20-olimex/linux-sunxi/                    # Путь где хранится исходники ядра 
 PWD := $(shell pwd)
 
 default:
