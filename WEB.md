@@ -191,6 +191,10 @@ systemctl restart php7.0-fpm.service
 https://www.geekality.net/2011/05/01/php-how-to-proportionally-resize-an-uploaded-image/
 
 
+### PHP: извлечение изображений из MySQL Blob непосредственно в тег 
+header('Content-type: ' . $image['mime_type']); echo $image['file_data'];
+
+http://ruphp.com/php-mysql-blob-x43f.html
 
 
 
