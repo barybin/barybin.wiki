@@ -197,6 +197,9 @@ header('Content-type: ' . $image['mime_type']); echo $image['file_data'];
 http://ruphp.com/php-mysql-blob-x43f.html
 
 
+### Верстка 
+https://dwstroy.ru/video/raznoe/
+
 
 
 
