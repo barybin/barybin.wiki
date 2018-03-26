@@ -3,3 +3,7 @@ http://dev-lab.info/2011/01/%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BF%D0%BE%D0
 
 ### How to speed-up Windows 7?
 http://de77.com/how-to-speed-up-windows-7
+
+### 10 Алгоритмов интеллектуального анализа данных
+https://tproger.ru/translations/top-10-data-mining-algorithms/
+
