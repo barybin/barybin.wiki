@@ -375,6 +375,9 @@ https://habrahabr.ru/company/ruvds/blog/325522/
 ### 35. Настройка фаервола с помощью iptables за пять минут
 https://eax.me/iptables/
 
+### 36. IP камера
+http://sedexp.net/equipment/setting-ip-camera-live-stream-experiments
+
 
 
 
