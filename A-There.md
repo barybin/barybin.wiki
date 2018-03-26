@@ -13,6 +13,8 @@ https://zabbix.org/wiki/Zabbix_on_the_Raspberry_Pi_(OS_Raspbian)
 http://www.ekzorchik.ru/2017/05/installing-zabbix-on-raspberry-pi-3-model-b/
 https://habrahabr.ru/company/zabbix/blog/268119/
 
+http://linuxscada.info/
+
 
 
 
