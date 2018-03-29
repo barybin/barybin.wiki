@@ -200,6 +200,9 @@ http://ruphp.com/php-mysql-blob-x43f.html
 ### Верстка 
 https://dwstroy.ru/video/raznoe/
 
+### Отладка PHP кода
+https://www.youtube.com/watch?v=poty5nKk2m4
+
 
 
 
