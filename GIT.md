@@ -1,3 +1,95 @@
+# Список маршрутов
+route -n 
+# бекап
+sudo cp /etc/network/interfaces interfaces.backup
+# 
+sudo nano interfaces
+
+auto eth0
+iface eth0 inet static
+adderess 192.168.1.78
+netmask 255.255.255.0
+geteway 192.168....
+
+### client
+nano /etc/client
+
+ip имя_domen_server
+
+### если нужно установить shh-server
+sudo apt-get install openssh-server
+
+### sudo nano /etc/ssh/sshd_config
+### изменить параметр
+PasswordAuthentication no
+
+sudo restart ssh
+
+sudo adduser git
+sudo adduser git
+su git
+cd
+mkdir .ssh 
+chmod 700 .ssh
+touch .ssh/authorized_key
+chmod 600 .ssh/authorized_key
+
+##client
+ssh-keygen
+cd ~/.ssh
+ls
+sudo cp id_rsa.pub
+
+### server
+cat id_rsa.pub
+cat id_rsa.pub >> ~/.ssh/authorized_key
+exit
+
+## client
+
+###server
+cat /etc/shells
+which git-shell
+###/usr/bin/git-shell
+nano /etc/shells
+usr/bin/git-shell
+sudo chsh git
+### Login ..... : /usr/bin/git-shell
+
+cd /opt
+sudo mkdir git
+cd git
+sudo mkdir project-name.git
+cd project-name.git/
+sudo git init --bare
+cd /opt
+sudo chown -R git:git git
+
+## client
+sudo apt-get install git
+git config --global user.name "Joe Bloggs"
+git config --global user.email lay@keaz.ru
+git config --global core.editor gedit
+mkdir develop
+cd develop/
+mkdir progect
+cd progect
+git init
+touch README f.c f1.h
+git add .
+git commit -m 'init commit'
+git remote add origin git@gitserver:/opt/git/progect-name.git
+git push origin master
+sudo apt-get install git-gui
+
+### http://cccp-blog.com/koding/sozdayom-git-server-svoimi-rukami
+
+
+
+
+
+
+
 ### Обновление git
 #### Обновление данных 
 git pull 
