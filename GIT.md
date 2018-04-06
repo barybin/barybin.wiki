@@ -90,6 +90,17 @@ sudo apt-get install git-gui
 
 
 
+
+
+
+
+
+
+
+
+
+
+
 ### Обновление git
 #### Обновление данных 
 git pull 
