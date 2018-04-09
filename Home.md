@@ -1,3 +1,6 @@
+
+
+
 ### 1. `spidev SPI buffer size`
 
 #spidev.bufsiz=32768
