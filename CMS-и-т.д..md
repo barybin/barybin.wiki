@@ -12,6 +12,11 @@ https://github.com/Platron?page=1
 
 
 
+### ОШибки
+short_open_tag value must be turned on in you php.ini or .htaccess file.
+строку: short_open_tag = Off и замените на short_open_tag = On. И не забудьте перезагрузить apache
+
+
 
 
 
