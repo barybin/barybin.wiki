@@ -48,3 +48,10 @@ https://micro-pi.ru/%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8
 
 
 
+
+###  I2C в Raspberry Pi, работаем с ADC-DAC PCF8591  (Контроллер заряда)
+https://ph0en1x.net/94-adc-dac-pcf8591-raspberry-pi-tutorial-i2c-bus-python.html
+
+
+
+
