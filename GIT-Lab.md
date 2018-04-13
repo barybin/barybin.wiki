@@ -31,6 +31,16 @@ gitlab-ctl reconfigure
 ###http://blog.bissquit.com/unix/debian/ustanovka-gitlab/
 
 
+### Смена порта
+
+    sudo -e /etc/gitlab/gitlab.rb
+    Change external_url from yourdomain.com to yourdomain.com:9999
+    9999 -> Port you want it to run
+    sudo gitlab-ctl reconfigure
+
+
+
+
 
 
 
