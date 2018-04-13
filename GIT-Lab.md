@@ -1,3 +1,6 @@
+### Установка на apatch с виртуальными хостами 
+https://kevingoedecke.me/2015/09/17/setup-gitlab-on-debian-7-with-existing-apache-webserver/
+
 ### https://www.digitalocean.com/community/questions/configuring-owncloud-gitlab-regular-webserver-help?comment=52996
 
 apt-get install curl \
