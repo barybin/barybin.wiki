@@ -1,3 +1,5 @@
+### https://www.digitalocean.com/community/questions/configuring-owncloud-gitlab-regular-webserver-help?comment=52996
+
 apt-get install curl \
                 openssh-server \
                 ca-certificates \
