@@ -1,3 +1,79 @@
+###https://www.youtube.com/watch?v=6SXH_ftKWDg
+
+cd /tmp/
+curl -O http://vestacp.com/pub/vst-install.sh
+sudo shmod +x ./vst-install.sh
+sudo bash vst-install.sh
+
+### Для домена
+### LET’S ENCRYPT SSL http://www.servermom.org/install-lets-encrypt-certificate-vestacp/
+cd /usr/local
+apt-get install git -y
+git clone https://github.com/certbot/certbot.git
+git clone https://github.com/letsencrypt/letsencrypt.git
+git clone https://github.com/interbrite/letsencrypt-vesta.git
+mkdir -p /etc/letsencrypt/webroot
+ln -s /usr/local/letsencrypt-vesta/letsencrypt.conf /etc/apache2/conf.d/letsencrypt.conf
+ln -s /usr/local/letsencrypt/letsencrypt-auto /usr/local/bin/letsencrypt-auto
+ln -s /usr/local/letsencrypt-vesta/letsencrypt-vesta /usr/local/bin/letsencrypt-vesta
+service apache2 restart
+##letsencrypt-vesta username domain
+## Example:
+letsencrypt-vesta admin servermom.xyz
+
+### also really suggest you to read the full documentation of the script at Github page. For instance if you want to install SSL on multiple Vesta users and websites then basic command is :
+#sudo letsencrypt-vesta [-m email] [-u] user1 [domainlist1] [...-u userN [domainlistN]]
+
+#### После этого  (заработало)
+ nano /home/admin/conf/web/cloud.lazergrafiks.ru.nginx.conf
+###под строкой server_name вписываем код, указанный ниже (вместо domain.com указываем ваш сайт)
+return 301 https://domain.com$request_uri;
+return 301 https://cloud.lazergrafiks.ru$request_uri;
+
+### GitLab https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-gitlab-on-ubuntu-16-04 https://www.digitalocean.com/community/tutorials/how-to-secure-gitlab-with-let-s-encrypt-on-ubuntu-16-04
+sudo apt-get update
+sudo apt-get install ca-certificates curl openssh-server postfix
+
+cd /tmp
+curl -LO https://packages.gitlab.com/install/repositories/gitlab/gitlab-ce/script.deb.sh
+chmod +x script.deb.sh
+sudo /tmp/script.deb.sh
+sudo apt-get install gitlab-ce
+
+#### Если надо добавить права для фаервола 
+
+sudo add-apt-repository ppa:certbot/certbot
+
+sudo mkdir -p /var/www/letsencrypt
+
+sudo nano /etc/gitlab/gitlab.rb
+
+. . .
+nginx['custom_gitlab_server_config'] = "location ^~ /.well-known { root /var/www/letsencrypt; }"
+. . .
+
+sudo gitlab-ctl reconfigure
+
+
+### Ключи https://git.lazergrafiks.ru
+sudo certbot certonly --webroot --webroot-path=/usr/local/letsencrypt -d git.lazergrafiks.ru
+
+sudo nano /etc/gitlab/gitlab.rb
+
+. . .
+nginx['redirect_http_to_https'] = true
+. . .
+nginx['ssl_certificate'] = "/etc/letsencrypt/live/your_domain/fullchain.pem"
+nginx['ssl_certificate_key'] = "/etc/letsencrypt/live/your_domain/privkey.pem"
+. . .
+
+
+
+
+
+
+
+
 ### Установка на apatch с виртуальными хостами 
 https://kevingoedecke.me/2015/09/17/setup-gitlab-on-debian-7-with-existing-apache-webserver/
 
