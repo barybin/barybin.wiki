@@ -121,6 +121,24 @@ gitlab-ctl reconfigure
 
 
 
+<VirtualHost 172.18.220.82:8080>
+
+    ServerName git.schetmash.com
+    ServerAlias www.git.schetmash.com
+  # Custom log file locations
+  ErrorLog  /var/log/apache2/gitlab_error.log
+  CustomLog /var/log/apache2/gitlab_access.log combined
+
+  ProxyRequests     Off
+  ProxyPreserveHost On
+  ProxyPass / http://127.0.0.1:8008/
+  <Location />
+    ProxyPassReverse /
+    Order deny,allow
+    Allow from all
+</Location>
+
+
 
 
 
