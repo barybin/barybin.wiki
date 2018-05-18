@@ -20,6 +20,10 @@ https://www.geeksforgeeks.org/socket-programming-cc/
 ### Sockets - Server & Client - 2018
 http://www.bogotobogo.com/cplusplus/sockets_server_client.php
 
+#Simple TCP server with multiple clients C/unix - РАБОТАЕТ
+https://stackoverflow.com/questions/16328118/simple-tcp-server-with-multiple-clients-c-unix
+
+
 
 #include <stdio.h>
 #include <stdlib.h>
