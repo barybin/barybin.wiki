@@ -1,3 +1,6 @@
+### Проброс порта внутрь сети через NAT в Linux
+https://www.opennet.ru/base/net/nat_redirect.txt.html
+
 ### ОТличный пример чата 
 https://notes.shichao.io/unp/ch5/
 
