@@ -5,6 +5,8 @@ https://www.opennet.ru/base/net/nat_redirect.txt.html
 https://notes.shichao.io/unp/ch5/
 
 
+https://simpledevcode.wordpress.com/2016/06/16/client-server-chat-in-c-using-sockets/
+
 https://www.thegeekstuff.com/2011/12/c-socket-programming/?utm_source=feedburner
 
 https://www.thecrazyprogrammer.com/2017/06/socket-programming.html
