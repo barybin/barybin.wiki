@@ -38,3 +38,6 @@ https://olddocs.phalconphp.com/ru/latest/reference/tutorial-rest.html
 #### Send a HTTPS POST request with C#
 http://www.terminally-incoherent.com/blog/2008/05/05/send-a-https-post-request-with-c/
 
+#### Downloading binary files with C# using HTTP POST
+https://www.experts-exchange.com/questions/26533870/Downloading-binary-files-with-C-using-HTTP-POST.html
+
