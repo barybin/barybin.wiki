@@ -203,6 +203,10 @@ https://dwstroy.ru/video/raznoe/
 ### Отладка PHP кода
 https://www.youtube.com/watch?v=poty5nKk2m4
 
+### MYSQL
+https://neoblogs.net/2013/10/23/rabota-s-mysql-serverom-s-pomoshhyu-komandnoj-stroki-terminala-linux/
+
+
 
 
 
