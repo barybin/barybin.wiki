@@ -1,3 +1,104 @@
+
+
+void main()
+{
+
+
+unsigned short Typeuser = 512;//0100
+unsigned short TypeuserInn = 256;
+unsigned short TyperetailAddress = 768;
+unsigned short TyperetailPlace = 1024; //400
+unsigned short TypekktRegId = 1280; //500
+unsigned short TypeInnOFD = 1536; //600
+unsigned short TypeNameOFD = 1792;//700
+unsigned short TypesellerAddress = 2048; //800
+unsigned short TypetaxationType = 2304; //900
+unsigned short TypedateTime = 2560; //a00
+unsigned short TypedocumentKktVersion = 2816; //b00
+unsigned short TypeKKTMODE = 3072; //c00
+unsigned short TypeADVANCEDKKTMODE = 3328; //d00
+unsigned short TypepaymentAgentType = 3584; //e00
+unsigned short TypeFPS = 3840; //f00
+
+
+
+char user[144];
+char userInn[12];
+char retailAddress[144];
+char retailPlace[48];
+char kktRegId[20];
+char sellerAddress[48];
+unsigned char taxationType;
+char dateTime[5];
+char documentKktVersion;
+unsigned char KKTMODE;
+unsigned char ADVANCEDKKTMODE;
+unsigned char paymentAgentType;
+unsigned char FPS;
+
+unsigned char CRCData;
+
+// Type(2) длина данные
+
+
+}
+
+
+   #include <stdio.h>
+    #include <stdlib.h>
+
+    typedef unsigned char byte;
+
+    //CRC-8 - based on the CRC8 formulas by Dallas/Maxim
+    //code released under the therms of the GNU GPL 3.0 license
+    byte CRC8(const byte *data, int len)
+        {
+        byte crc = 0x00;
+        int i=0;
+        while (len--) {
+
+                crc ^= data[i];
+//              printf("%d",i);
+//              printf(" \n    %d\n",crc);
+                i++;
+          }
+      return crc;
+    }
+
+
+
+    void main()
+    {
+      const byte test1[8] = {0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07, 0x08};
+      const byte test2[4] = {0x12, 0x34, 0x56, 0x78};
+      const byte test3[7] = {76, 97, 109, 109, 101, 114, 116};
+
+      printf("\r\n CRC8 for test1: %d  CRC8for test2: %d   CRC8for test2: %d  \r\n", CRC8(&test1[0], 8), CRC8(&test2[0], 4),  CRC8(&test3[0], 7));
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-gitlab-on-ubuntu-16-04
 
 
