@@ -1,3 +1,7 @@
+http://abrudtkuhl.github.io/WordPressSharp/
+https://github.com/wp-net/WordPressPCL
+
+
 #### ZEND
 https://www.fusioncharts.com/blog/creating-charts-zend-framework-3-fusioncharts-using-database/
 
