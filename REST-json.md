@@ -1,3 +1,23 @@
+
+### Wordpress 
+#### Получение всех публичных данных
+$response = wp_remote_get( 'http://danielpataki.com/wp-json/wp/v2/posts');
+#### базовая аутентификация
+$response = wp_remote_get( 'http://username:password@danielpataki.com/wp-json/wp/v2/posts/445/meta');
+### Отправка данных
+#### json_decode() в PHP.
+$args['body'] = array(
+	'title' => 'API TEST',
+	'status' => 'draft',
+	'content' => 'content'
+);
+$response = wp_remote_post( 'http://username:password@danielpataki.com/wp-json/wp/v2/posts/', $args );
+
+
+
+
+
+
 ### PHP
 http://www.codeisart.ru/blog/creating-parsing-json-data-php/
 
