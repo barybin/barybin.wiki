@@ -1,3 +1,13 @@
+### Wordpress перевод данных плагин WPML
+
+
+### EXSEL конвертация данных на PHP
+
+
+
+
+
+
 ### 1 Web
 http://lezhenkin.ru/examples/php/reg-auth-users/
 
