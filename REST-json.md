@@ -18,6 +18,10 @@ $response = wp_remote_post( 'http://username:password@danielpataki.com/wp-json/w
 
 
 
+
+
+
+
 ### PHP
 http://www.codeisart.ru/blog/creating-parsing-json-data-php/
 
