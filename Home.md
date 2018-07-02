@@ -1,3 +1,11 @@
+### Знакомство с гео-библиотекой S2 от Google и примеры использования
+https://habr.com/company/badoo/blog/352754/&amp;utm_medium=rss&amp;utm_campaign=352754
+
+### Конференция DEFCON 21. “Секретная жизнь SIM карт”. Эрик Батлер, Карл Кошер
+https://habr.com/company/ua-hosting/blog/352268/&amp;utm_medium=rss&amp;utm_campaign=352268
+
+
+
 ### Конференция DEFCON 23. «Как я сбивал назойливый дрон соседского ребёнка». Майкл Робинсон
 https://habr.com/company/ua-hosting/blog/352942/&amp;utm_medium=rss&amp;utm_campaign=352942
 
