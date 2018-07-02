@@ -4,6 +4,11 @@ https://habr.com/company/badoo/blog/352754/&amp;utm_medium=rss&amp;utm_campaign=
 ### Конференция DEFCON 21. “Секретная жизнь SIM карт”. Эрик Батлер, Карл Кошер
 https://habr.com/company/ua-hosting/blog/352268/&amp;utm_medium=rss&amp;utm_campaign=352268
 
+### Работа с уведомлениями о событиях IOT объектов и GPS трекеров
+https://habr.com/company/euler2012/blog/352020/&amp;utm_medium=rss&amp;utm_campaign=352020
+
+
+
 
 
 ### Конференция DEFCON 23. «Как я сбивал назойливый дрон соседского ребёнка». Майкл Робинсон
