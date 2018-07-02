@@ -15,6 +15,14 @@ https://stackoverflow.com/questions/18570936/libxl-with-php-excel-read-performan
 #### Инструкция
 http://security-corp.org/programming/19535-realizaciya-bystrogo-importa-iz-excel-na-php.html
 
+#### Работа с Excel средствами PHP
+http://tokmakov.msk.ru/blog/psts/7/
+https://archive.codeplex.com/?p=phpexcel
+https://github.com/PHPOffice/PHPExcel
+
+
+
+
 
 
 
