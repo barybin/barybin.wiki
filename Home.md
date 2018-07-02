@@ -1,5 +1,7 @@
+### Конференция DEFCON 23. «Как я сбивал назойливый дрон соседского ребёнка». Майкл Робинсон
+https://habr.com/company/ua-hosting/blog/352942/&amp;utm_medium=rss&amp;utm_campaign=352942
 
-
+###
 void main()
 {
 
