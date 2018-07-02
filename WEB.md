@@ -1,11 +1,22 @@
 ### Wordpress перевод данных плагин WPML
 
+### Создание собственных таблиц в базе данных WordPress
+
 
 
 
 
 
 ### EXSEL конвертация данных на PHP
+#### PHP Extension interface to the Excel writing/reading library
+https://github.com/iliaal/php_excel
+https://ilia.ws/archives/222-PHP-Excel-Extension.html
+https://stackoverflow.com/questions/18570936/libxl-with-php-excel-read-performance
+#### Инструкция
+http://security-corp.org/programming/19535-realizaciya-bystrogo-importa-iz-excel-na-php.html
+
+
+
 
 
 
