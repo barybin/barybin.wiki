@@ -20,8 +20,8 @@ http://tokmakov.msk.ru/blog/psts/7/
 https://archive.codeplex.com/?p=phpexcel
 https://github.com/PHPOffice/PHPExcel
 
-
-
+### Работает на 100% 
+https://trinitytuts.com/create-csv-and-excel-using-php/
 
 
 
