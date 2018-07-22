@@ -30,6 +30,44 @@ letsencrypt-vesta admin servermom.xyz
 return 301 https://domain.com$request_uri;
 return 301 https://cloud.lazergrafiks.ru$request_uri;
 
+
+
+????????? Доп информация проверить ????
+(Note: mydomain.com must be accessible from the internet, domain must point to IP of your server)
+Here are the steps:
+CODE: SELECT ALL
+cd /root
+git clone https://github.com/letsencrypt/letsencrypt
+cd letsencrypt
+./letsencrypt-auto --help
+Then run:
+CODE: SELECT ALL
+./letsencrypt-auto certonly --renew-by-default --webroot -w /home/admin/web/[YOUR-HOSTNAME]/public_html -d [YOUR-HOSTNAME]
+If succeed, this procedure will create folder /etc/letsencrypt/live/mydomain.com with cert.pem and privkey.pem files.
+Now replace self-signed SSL with newly created SSL:
+CODE: SELECT ALL
+cp /etc/letsencrypt/live/mydomain.com/cert.pem /usr/local/vesta/ssl/certificate.crt
+cp /etc/letsencrypt/live/mydomain.com/privkey.pem /usr/local/vesta/ssl/certificate.key
+Finaly, restart VestaCP:
+CODE: SELECT ALL
+service vesta restart
+That's it.
+P.S.
+To renew SSL, every 2 months run via cron:
+CODE: SELECT ALL
+cd /root/letsencrypt
+git pull
+./letsencrypt-auto certonly --renew-by-default --webroot -w /home/admin/web/[YOUR-HOSTNAME]/public_html -d [YOUR-HOSTNAME]
+cp /etc/letsencrypt/live/mydomain.com/cert.pem /usr/local/vesta/ssl/certificate.crt
+cp /etc/letsencrypt/live/mydomain.com/privkey.pem /usr/local/vesta/ssl/certificate.key
+sudo service vesta restart
+???????
+
+
+
+
+
+
 ### GitLab https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-gitlab-on-ubuntu-16-04 https://www.digitalocean.com/community/tutorials/how-to-secure-gitlab-with-let-s-encrypt-on-ubuntu-16-04
 sudo apt-get update
 sudo apt-get install ca-certificates curl openssh-server postfix
