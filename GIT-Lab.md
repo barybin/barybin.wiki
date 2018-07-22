@@ -63,6 +63,12 @@ cp /etc/letsencrypt/live/mydomain.com/privkey.pem /usr/local/vesta/ssl/certifica
 sudo service vesta restart
 ???????
 
+??? Косяк ?????
+   To fix these errors, please make sure that your domain name was
+   entered correctly and the DNS A/AAAA record(s) for that domain
+   contain(s) the right IP address.
+
+// У меня не был указан IP адрес основного домена 
 
 
 
