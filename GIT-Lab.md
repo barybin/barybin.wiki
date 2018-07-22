@@ -30,7 +30,11 @@ letsencrypt-vesta admin servermom.xyz
 return 301 https://domain.com$request_uri;
 return 301 https://cloud.lazergrafiks.ru$request_uri;
 
+## НАСТРОЙКА NGINX
+https://webhamster.ru/mytetrashare/index/mtb0/14991534418vkti2e3xh
 
+## НАСТРОЙКА APACHE
+http://blog.sedicomm.com/2017/08/03/nastrojka-https-besplatnyj-sertifikat-let-s-encrypt-i-virtualnyj-ssl-hosting-na-apache/
 
 ????????? Доп информация проверить ????
 (Note: mydomain.com must be accessible from the internet, domain must point to IP of your server)
