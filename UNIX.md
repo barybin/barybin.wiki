@@ -1,3 +1,8 @@
+### Оперативная память
+ ps aux --sort -rss
+
+
+
 ###  открытые порты в Linux
  sudo netstat -ntulp
  sudo lsof -i
