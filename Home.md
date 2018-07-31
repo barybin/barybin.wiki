@@ -1,3 +1,13 @@
+### Захват рукопожатий (handshake) в Kali Linux
+https://hackware.ru/?p=86
+
+
+
+
+
+
+
+
 ### Знакомство с гео-библиотекой S2 от Google и примеры использования
 https://habr.com/company/badoo/blog/352754/&amp;utm_medium=rss&amp;utm_campaign=352754
 
