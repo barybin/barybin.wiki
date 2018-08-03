@@ -1,3 +1,11 @@
+### Вебинар для разработчиков по продукции компании SIMCOM
+
+https://docviewer.yandex.ru/view/0/?*=B0%2F0Q1pO7JAoez9fkLCB7ZUabKp7InVybCI6Imh0dHBzOi8vd3d3Lm1hY3JvZ3JvdXAucnUvZG9jcy81MjYiLCJ0aXRsZSI6IjUyNiIsInVpZCI6IjAiLCJ5dSI6Ijc1MjgzMDM0NzE1MjI5MTcxNzAiLCJub2lmcmFtZSI6dHJ1ZSwidHMiOjE1MzMyMDIyNzk4MDAsInNlcnBQYXJhbXMiOiJsYW5nPXJ1Jm5hbWU9NTI2JnRtPTE1MzMyMDIyMjgmdGxkPXJ1JnRleHQ9QVQlMjAlMkJGU0xTJTIwJTNEJTIwQyUzQSUyMCZ1cmw9aHR0cHMlM0ElMkYlMkZ3d3cubWFjcm9ncm91cC5ydSUyRmRvY3MlMkY1MjYmbHI9OCZtaW1lPXBkZiZsMTBuPXJ1JnNpZ249NWRkNWMwNjA5YjYxYzk3ZWM5ODIwMTU2ODc3YTVlY2Ima2V5bm89MCJ9&page=14&lang=ru
+
+
+
+
+
 ### Система удаленного запуска двигателя автомобиля (SIM800L + Arduino), c управлением по DTMF, и отчетами по SMS.
 https://github.com/martinhol221/SIM800L_DTMF_control
 
