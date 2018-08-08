@@ -1,3 +1,35 @@
+### I2C
+https://www.raspberrypi.org/forums/viewtopic.php?t=74763
+###
+http://we.easyelectronics.ru/pilamaster/raspberry-pi-rabotaem-s-i2c-na-python.html
+###
+http://raspberrypi.ru/blog/150.html
+###
+https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial
+###
+http://tuxbabe.eu/raspalyzer.html
+###
+https://www.raspberrypi.org/forums/viewtopic.php?t=75033
+###
+http://abyz.me.uk/rpi/pigpio/python.html
+###
+http://codius.ru/articles/Raspberry_Pi_3_GPIO_%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5
+###
+https://github.com/joan2937/pigpio/tree/master/EXAMPLES/Python
+###
+https://habr.com/post/357918/
+###
+http://we.easyelectronics.ru/pilamaster/raspberry-pi-rabotaem-s-i2c-na-python.html
+
+
+
+
+
+
+
+
+
+
 ### Вебинар для разработчиков по продукции компании SIMCOM
 
 https://docviewer.yandex.ru/view/0/?*=B0%2F0Q1pO7JAoez9fkLCB7ZUabKp7InVybCI6Imh0dHBzOi8vd3d3Lm1hY3JvZ3JvdXAucnUvZG9jcy81MjYiLCJ0aXRsZSI6IjUyNiIsInVpZCI6IjAiLCJ5dSI6Ijc1MjgzMDM0NzE1MjI5MTcxNzAiLCJub2lmcmFtZSI6dHJ1ZSwidHMiOjE1MzMyMDIyNzk4MDAsInNlcnBQYXJhbXMiOiJsYW5nPXJ1Jm5hbWU9NTI2JnRtPTE1MzMyMDIyMjgmdGxkPXJ1JnRleHQ9QVQlMjAlMkJGU0xTJTIwJTNEJTIwQyUzQSUyMCZ1cmw9aHR0cHMlM0ElMkYlMkZ3d3cubWFjcm9ncm91cC5ydSUyRmRvY3MlMkY1MjYmbHI9OCZtaW1lPXBkZiZsMTBuPXJ1JnNpZ249NWRkNWMwNjA5YjYxYzk3ZWM5ODIwMTU2ODc3YTVlY2Ima2V5bm89MCJ9&page=14&lang=ru
