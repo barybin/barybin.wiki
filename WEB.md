@@ -1,11 +1,33 @@
 ### Yii 2.0
 
+### WordPressSharp
+http://abrudtkuhl.github.io/WordPressSharp/
+
+### WP REST API Part 2: Customizing Default Endpoints and Adding New Ones 
+https://deliciousbrains.com/wp-rest-api-customizing-endpoints-adding-new-ones/
+
+### WORDPRESS создание API точек
+https://developer.wordpress.org/rest-api/extending-the-rest-api/adding-custom-endpoints/
+
+### Пример создания простых API
+https://gist.github.com/pinalj/5763b40d0e9f6656a49f41f55cf07a73
+
+
+
+
+
+
 #### Полное руководство по Yii 2.0
 Данное руководство выпущено в соответствии с положениями о документации Yii. All Rights Reserved.
 https://yiico.ru/blog/551-polnoe-rukovodstvo-po-yii-20
 
 #### Copyright 2016by Tutorials Point (I) Pvt. Ltd. 
 https://www.tutorialspoint.com/yii/yii_tutorial.pdf
+
+#### Полное руководство по Yii 2.0
+https://yiico.ru/blog/551-polnoe-rukovodstvo-po-yii-20
+
+
 
 ## ZEND 
 ### книга для начинающих
