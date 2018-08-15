@@ -7,7 +7,12 @@ https://yiico.ru/blog/551-polnoe-rukovodstvo-po-yii-20
 #### Copyright 2016by Tutorials Point (I) Pvt. Ltd. 
 https://www.tutorialspoint.com/yii/yii_tutorial.pdf
 
-### 
+## ZEND 
+### книга для начинающих
+https://endangcahyapermana.files.wordpress.com/2016/03/zend-framework-a-beginners-guide.pdf
+
+
+
 
 
 
