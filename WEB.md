@@ -7,11 +7,13 @@ http://abrudtkuhl.github.io/WordPressSharp/
 https://deliciousbrains.com/wp-rest-api-customizing-endpoints-adding-new-ones/
 
 
-### WORDPRESS создание API точек
+### WORDPRESS создание API точек (веб-сервис)
 https://developer.wordpress.org/rest-api/extending-the-rest-api/adding-custom-endpoints/
+
 
 ### Пример создания простых API
 https://gist.github.com/pinalj/5763b40d0e9f6656a49f41f55cf07a73
+
 
 
 
