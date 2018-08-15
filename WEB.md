@@ -1,3 +1,23 @@
+### Yii 2.0
+
+#### Полное руководство по Yii 2.0
+Данное руководство выпущено в соответствии с положениями о документации Yii. All Rights Reserved.
+https://yiico.ru/blog/551-polnoe-rukovodstvo-po-yii-20
+
+#### Copyright 2016by Tutorials Point (I) Pvt. Ltd. 
+https://www.tutorialspoint.com/yii/yii_tutorial.pdf
+
+### 
+
+
+
+### Платформа для быстрого создания RESTful API
+https://habr.com/post/318724/
+
+
+
+
+
 ### Wordpress перевод данных плагин WPML
 
 ### Создание собственных таблиц в базе данных WordPress
