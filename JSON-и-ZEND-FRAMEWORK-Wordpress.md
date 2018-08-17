@@ -18,6 +18,9 @@ https://blog.alejandrocelaya.com/2015/09/12/my-first-approach-to-zend-expressive
 https://framework.zend.com/blog/2017-08-08-expressive-rest-representations.html
 https://docs.zendframework.com/zend-expressive/v2/reference/usage-examples/
 https://letsclearitup.com.ua/books/2018/expressive-cookbook.pdf
+https://www.sitepoint.com/rapid-enterprise-app-development-zend-expressive/
+
+
 
 
 
