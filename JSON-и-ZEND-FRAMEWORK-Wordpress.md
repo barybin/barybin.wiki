@@ -15,6 +15,10 @@ https://xtreamwayz.com/blog/2015-12-12-setup-doctrine-for-zend-expressive
 https://ruseller.com/lessons.php?rub=37&id=2836
 #### My first approach to Zend Expressive
 https://blog.alejandrocelaya.com/2015/09/12/my-first-approach-to-zend-expressive/
+https://framework.zend.com/blog/2017-08-08-expressive-rest-representations.html
+https://docs.zendframework.com/zend-expressive/v2/reference/usage-examples/
+https://letsclearitup.com.ua/books/2018/expressive-cookbook.pdf
+
 
 
 
