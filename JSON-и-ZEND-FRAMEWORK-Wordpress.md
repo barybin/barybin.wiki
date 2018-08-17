@@ -5,9 +5,9 @@ https://github.com/wp-net/WordPressPCL
 ## ZEND
 https://www.fusioncharts.com/blog/creating-charts-zend-framework-3-fusioncharts-using-database/
 
-### Книга по Zend 3
+#### Книга по Zend 3
 https://olegkrivtsov.github.io/using-zend-framework-3-book/html/ru/
-### Setup ZF3 with Doctrine and MySQL Docker environment
+#### Setup ZF3 with Doctrine and MySQL Docker environment
 https://www.andreas.lu/blog/show/34
 
 
