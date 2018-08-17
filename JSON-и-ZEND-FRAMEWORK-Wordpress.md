@@ -13,6 +13,9 @@ https://www.andreas.lu/blog/show/34
 https://xtreamwayz.com/blog/2015-12-12-setup-doctrine-for-zend-expressive
 #### Подключение модулей к zend expressive
 https://ruseller.com/lessons.php?rub=37&id=2836
+#### My first approach to Zend Expressive
+https://blog.alejandrocelaya.com/2015/09/12/my-first-approach-to-zend-expressive/
+
 
 
 ### Doctrine and Zend Framework 3 
