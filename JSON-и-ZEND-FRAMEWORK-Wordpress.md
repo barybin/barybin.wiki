@@ -9,6 +9,10 @@ https://www.fusioncharts.com/blog/creating-charts-zend-framework-3-fusioncharts-
 https://olegkrivtsov.github.io/using-zend-framework-3-book/html/ru/
 #### Setup ZF3 with Doctrine and MySQL Docker environment
 https://www.andreas.lu/blog/show/34
+#### How to setup doctrine for zend expressive 
+https://xtreamwayz.com/blog/2015-12-12-setup-doctrine-for-zend-expressive
+#### Подключение модулей к zend expressive
+https://ruseller.com/lessons.php?rub=37&id=2836
 
 
 ### Doctrine and Zend Framework 3 
