@@ -5,6 +5,9 @@ https://github.com/wp-net/WordPressPCL
 ## ZEND
 https://www.fusioncharts.com/blog/creating-charts-zend-framework-3-fusioncharts-using-database/
 
+### Книга по Zend 3
+https://olegkrivtsov.github.io/using-zend-framework-3-book/html/ru/
+
 ### Doctrine and Zend Framework 3 
 #### Очень интересный канал о ZEND Framework 3
 https://www.youtube.com/watch?v=8wpOwDcLajs
