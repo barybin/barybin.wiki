@@ -1,3 +1,9 @@
+### SSL список поддерживаемых шифрований
+nmap --script ssl-enum-ciphers -p 443 example.com
+##### Получить используемые сертификаты ресурса
+openssl s_client -connect www.test.lazergrafiks.ru:443 
+
+
 ### I2C
 https://www.raspberrypi.org/forums/viewtopic.php?t=74763
 ###
