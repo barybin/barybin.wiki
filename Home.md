@@ -1,12 +1,17 @@
 
 
 
-
+#SSL
 ### SSL список поддерживаемых шифрований
 ##### Проверка параметров SSL/TLS-серверов с помощью nmap
 nmap --script ssl-enum-ciphers -p 443 example.com
 ##### Получить используемые сертификаты ресурса
 openssl s_client -connect www.test.lazergrafiks.ru:443 
+### Проверка параметров SSL/TLS-серверов в консоли FreeBSD
+https://sergeysl.ru/check-parameters-of-ssl-tls-servers-on-freebsd-console/
+
+
+
 
 
 
