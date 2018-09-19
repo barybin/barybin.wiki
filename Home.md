@@ -11,6 +11,9 @@ openssl s_client -connect www.test.lazergrafiks.ru:443
 https://www.mkssoftware.com/docs/man1/openssl_s_client.1.asp
 ##### Изменение удаленного сертификата с OpenSSL 
 https://langui.sh/2009/03/14/checking-a-remote-certificate-chain-with-openssl/
+### https://blog.yimingliu.com/2008/02/04/testing-https-with-openssl/
+### GET / HTTP/1.0
+
 
 ### Проверка параметров SSL/TLS-серверов в консоли FreeBSD
 https://sergeysl.ru/check-parameters-of-ssl-tls-servers-on-freebsd-console/
