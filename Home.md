@@ -1,7 +1,14 @@
 
+# SSL + GOST
+#### Docker-образы с поддержкой ГОСТ-сертификатов в openssl, curl, php, nginx
+http://www.pvsm.ru/nginx/277844
+#### Написание HTTP-запросов с помощью Curl
+http://rus-linux.net/lib.php?name=/MyLDP/internet/curlrus.html
+
 
 
 #SSL
+
 ### SSL список поддерживаемых шифрований
 ##### Проверка параметров SSL/TLS-серверов с помощью nmap
 nmap --script ssl-enum-ciphers -p 443 example.com
