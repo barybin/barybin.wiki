@@ -7,6 +7,9 @@
 nmap --script ssl-enum-ciphers -p 443 example.com
 ##### Получить используемые сертификаты ресурса
 openssl s_client -connect www.test.lazergrafiks.ru:443 
+#####  openssl s_client SSL/TLS client program 
+https://www.mkssoftware.com/docs/man1/openssl_s_client.1.asp
+
 ### Проверка параметров SSL/TLS-серверов в консоли FreeBSD
 https://sergeysl.ru/check-parameters-of-ssl-tls-servers-on-freebsd-console/
 
