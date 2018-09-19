@@ -13,6 +13,8 @@ https://www.mkssoftware.com/docs/man1/openssl_s_client.1.asp
 https://langui.sh/2009/03/14/checking-a-remote-certificate-chain-with-openssl/
 ### https://blog.yimingliu.com/2008/02/04/testing-https-with-openssl/
 ### GET / HTTP/1.0
+### How To Use OpenSSL s_client To Check and Verify SSL/TLS Of HTTPS Webserver?
+https://www.poftut.com/use-openssl-s_client-check-verify-ssltls-https-webserver/
 
 
 ### Проверка параметров SSL/TLS-серверов в консоли FreeBSD
