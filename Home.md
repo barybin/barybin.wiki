@@ -1,3 +1,6 @@
+# Open printing Linux
+http://www.openprinting.org/driver/eplaser-jp/
+
 # PHP receipt printer library for use with ESC/POS-compatible thermal and impact printers. 
 https://github.com/mike42/escpos-php
 
