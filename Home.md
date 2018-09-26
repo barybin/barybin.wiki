@@ -1,3 +1,7 @@
+# PHP receipt printer library for use with ESC/POS-compatible thermal and impact printers. 
+https://github.com/mike42/escpos-php
+
+
 # Настройка индексации WordPress сайта поисковыми системами
 http://www.onwordpress.ru/index_yandex.html
 
