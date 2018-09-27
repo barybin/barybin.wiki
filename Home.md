@@ -1,3 +1,32 @@
+
+### Настрока SAMBA ubuntu 18.04 desktop
+1. Установка SAMBA 
+Настройка Samba в Ubuntu 16.04
+
+Начнем, как обычно, с установки. Установка Samba Ubuntu вместе со всеми необходимыми компонентами выполняется командой:
+
+sudo apt-get install -y samba samba-common python-glade2 system-config-samba
+
+2. Отредактировать настройки SAMBA 
+
+nano /etc/samba/smb.conf
+
+Добавить следующий конфигурационный параметр
+
+client max protocol = NT1
+
+3. Запустить Nautilus (файловый менеджер)
+3.1 Ввести название ресурса
+
+3.2 Ввести авторизационные параметры
+
+
+
+
+
+
+
+
 ### All in One SEO Pack - плагин для продвижения
 
 # Open printing Linux
