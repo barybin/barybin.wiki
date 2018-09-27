@@ -1,3 +1,5 @@
+### All in One SEO Pack - плагин для продвижения
+
 # Open printing Linux
 http://www.openprinting.org/driver/eplaser-jp/
 
