@@ -12,6 +12,18 @@ http://soft.lissi.ru/docs/lcssl_programmer_guide.pdf
 
 http://shamancode.blogspot.com/2010/05/28147-89.html
 
+https://github.com/LuaDist/openssl/blob/master/engines/ccgost/gost89.c
+
+https://github.com/sbraty/GOST-28147-89
+
+https://github.com/haneefmubarak/codefix
+
+https://github.com/dstucrypt/em-gost
+
+
+
+
+
 
 
 ### сборка openssl на raspberry-pi3
