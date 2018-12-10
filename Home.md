@@ -8,6 +8,7 @@ https://ru.stackoverflow.com/questions/507393/%D0%A8%D0%B8%D1%84%D1%80%D0%BE%D0%
 
 
 ### C
+http://soft.lissi.ru/docs/lcssl_programmer_guide.pdf
 
 
 
