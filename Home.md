@@ -1,3 +1,20 @@
+## ШИФРОВАНИЕ 
+### JAVA
+#### Пример (Шифрование по ГОСТ 28147-89 в bouncycastle java [закрыт])
+https://ru.stackoverflow.com/questions/507393/%D0%A8%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%93%D0%9E%D0%A1%D0%A2-28147-89-%D0%B2-bouncycastle-java
+
+
+
+
+
+### C
+
+
+
+
+
+
+
 
 ### Настрока SAMBA ubuntu 18.04 desktop
 1. Установка SAMBA 
