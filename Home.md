@@ -14,6 +14,9 @@ http://shamancode.blogspot.com/2010/05/28147-89.html
 
 
 
+### сборка openssl на raspberry-pi3
+https://raspberrypi.stackexchange.com/questions/66782/how-to-install-openssl-1-0-2-on-raspberry-pi3
+
 
 
 
