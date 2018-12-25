@@ -1,3 +1,13 @@
+
+
+### New Robotics and CNC products in stock
+https://olimex.wordpress.com/2018/07/19/new-robotics-and-cnc-products-in-stock/
+
+### OpenCV 4.0
+https://olimex.wordpress.com/2018/11/23/opencv-4-0-is-now-available-for-download/
+
+
+
 ## ШИФРОВАНИЕ 
 ### JAVA
 #### Пример (Шифрование по ГОСТ 28147-89 в bouncycastle java [закрыт])
