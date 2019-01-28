@@ -1,3 +1,7 @@
+### Про Raspberry pi
+ http://longlist.org/orange+pi+pc+with+uart+2+4a
+
+
 
 
 ### New Robotics and CNC products in stock
