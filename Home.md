@@ -1,6 +1,9 @@
 ### Про Raspberry pi
  http://longlist.org/orange+pi+pc+with+uart+2+4a
+###
 https://pirobotblog.wordpress.com/2017/03/18/setting-up-netbeans-for-the-raspberry-pi/
+###
+https://micro-pi.ru/category/%D0%BC%D0%B8%D0%BD%D0%B8-%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D1%8B/orange-pi/orange-pi-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/
 
 
 
