@@ -1,3 +1,7 @@
+### json - распарсить на bash
+https://itnan.ru/post.php?c=1&p=305370
+
+
 ### Про Raspberry pi
  http://longlist.org/orange+pi+pc+with+uart+2+4a
 ###
