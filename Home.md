@@ -1,3 +1,46 @@
+ Резервное копирование системы Orange Pi из eMMC в Linux
+Октябрь 31, 2017 Sniffy 0 Comment Armbian, linux, eMMC, backup, dd
+
+Чтобы сделать правильную резервную копию, систему из emmc не следует загружать. Для этого нужно загрузить образ с sd карты и запустить OPi с ним, чтобы у нас был доступ к eMMC, но он не использовался.
+
+1 — Вставим SD карту с установленной на ней системой Armbian в OPi и запустим.
+
+2 — Заходим под root
+
+sudo su
+1
+	
+sudo su
+
+3 — Устанавим p7zip:
+
+apt-get install p7zip
+1
+	
+apt-get install p7zip
+
+4 — Проверим, какое устройство является eMMC (оно должно быть mmcblk1):
+
+cat /proc/partitions
+df -h /
+1
+2
+	
+cat /proc/partitions
+df -h /
+
+5 — Создадим резервную копию сжатого eMMC:
+
+dd if=/dev/mmcblk1 bs=10M | 7zr a -bd -t7z -m0=lzma -mx=9 -mfb=64 -md=32m -ms=on -si emmc.img.7z
+1
+	
+dd if=/dev/mmcblk1 bs=10M | 7zr a -bd -t7z -m0=lzma -mx=9 -mfb=64 -md=32m -ms=on -si emmc.img.7z
+
+6 — Ждем завершения процесса (во время процесса в терминале ничего не появляется, мы должны подождать …).
+
+Как только процесс будет завершен, сжатое резервное изображение будет находиться в текущем каталоге и будет называться emmc.img.7z, резервное копирование системы можно сделать и на внешний накопитель.
+
+
 
 ### Hex Encode and Decode in C
 https://nachtimwald.com/2017/09/24/hex-encode-and-decode-in-c/
