@@ -1,3 +1,7 @@
+### Настройка принтера
+http://ru.d-ws.biz/articles/kyocera-m2030dn-lan-scan.shtml
+
+
 ### сброс пароля 
 https://habr.com/ru/post/54103/
 
