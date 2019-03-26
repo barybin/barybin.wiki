@@ -1,3 +1,692 @@
+
+
+    CREATE TABLE IF NOT EXISTS `wp_lk_kassa1` (
+      `id` int unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY,
+      `id_user` BIGINT unsigned NOT NULL,
+      `id_kassa` TINYINT unsigned NOT NULL,
+      `seria` TINYINT unsigned NOT NULL,
+      `machineNumber` varchar(7) NOT NULL,
+      `IDdatabase` TINYINT unsigned NOT NULL,
+      FOREIGN KEY (id_user) REFERENCES wp_users(ID)
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+SELECT Kode, Strix, sekcia, price FROM wp_lk_db WHERE wp_bd_id >= 10100000 AND wp_bd_id <= 10100016;
+// 8.3.11.3034 - 8.3.11.3133
+
+
+//  FOREIGN KEY (usr_id) REFERENCES usr(usr_id),
+Таблица wp_lk_kassa:
+ 
+    CREATE TABLE IF NOT EXISTS `wp_lk_kassa1` (
+      `id` int unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY,
+      `id_user` BIGINT unsigned NOT NULL,
+      `id_kassa` TINYINT unsigned NOT NULL,
+      `seria` TINYINT unsigned NOT NULL,
+      `machineNumber` varchar(7) NOT NULL,
+      `IDdatabase` TINYINT unsigned NOT NULL,
+      FOREIGN KEY (id_user) REFERENCES wp_users(ID)
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+
+
+    CREATE TABLE IF NOT EXISTS `wp_lk_kassa1` (
+      `id_wp_lk_kassa` BIGINT unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY,
+      `id_user` BIGINT unsigned NOT NULL,
+      `id_kassa` TINYINT unsigned NOT NULL,
+      `user` varchar(254) NOT NULL,
+      `userInn` varchar(12),
+      `retailAddress` varchar(254),
+      `retailPlace` varchar(96),
+      `kktRegId` varchar(20),
+      `InnOFD` varchar(20),
+      `NameOFD` varchar(48),
+      `sellerAddress` varchar(48),
+      `taxationType` TINYINT unsigned,
+      `dateTime` DATETIME,
+      `documentKktVersion` TINYINT unsigned,
+      `KKTMODE` TINYINT unsigned,
+      `ADVANCEDKKTMODE` TINYINT unsigned,
+      `paymentAgentType` TINYINT unsigned,
+      `FPS` varchar(6),
+      `synchronization` TINYINT unsigned,
+      `seria` TINYINT unsigned NOT NULL,
+      `machineNumber` varchar(7) NOT NULL,
+      `IDdatabase` TINYINT unsigned NOT NULL,
+      FOREIGN KEY (id_user) REFERENCES wp_users(ID)
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+alter table wp_lk_kassa1 ADD `wp_id_firm` BigInt Unsigned;
+
+
+
+это просто ограничение уникальности:
+ALTER TABLE wp_lk_kassa1 ADD CONSTRAINT seria_machineNumber
+UNIQUE (seria, machineNumber)
+	
+
+
+ALTER TABLE wp_lk_kassa1 ADD UNIQUE (seria, machineNumber);
+
+
+SELECT * FROM `user` WHERE `u_id_grup` IN (SELECT `u_id_grup` FROM `user` GROUP BY `u_id_grup` HAVING COUNT(*) > 1)
+
+// проверка уникальности 
+SELECT count(*),userInn FROM wp_lk_kassa1 GROUP BY id_wp_lk_kassa HAVING count(*) > 1
+SELECT count(*),machineNumber FROM wp_lk_kassa1 GROUP BY id_wp_lk_kassa HAVING count(*) > 1
+
+
+SELECT id_wp_lk_kassa, machineNumber FROM `wp_lk_kassa1` WHERE `machineNumber` IN (SELECT `machineNumber` FROM `wp_lk_kassa1` GROUP BY `machineNumber` HAVING COUNT(*) > 1)
+SELECT * FROM `wp_lk_kassa1` WHERE `machineNumber` IN (SELECT `machineNumber` FROM `wp_lk_kassa1` GROUP BY `machineNumber` HAVING COUNT(*) > 1)
+
+
+UPDATE `wp_lk_kassa1` SET seria = 255, machineNumber = 1 where id_wp_lk_kassa = 1000004
+
+UPDATE `wp_lk_kassa1` SET seria = 255, machineNumber = 57 where id_wp_lk_kassa = 6000002;
+UPDATE `wp_lk_kassa1` SET seria = 255, machineNumber = 58 where id_wp_lk_kassa = 10000001;
+UPDATE `wp_lk_kassa1` SET seria = 255, machineNumber = 59 where id_wp_lk_kassa = 10000002;
+UPDATE `wp_lk_kassa1` SET seria = 255, machineNumber = 60 where id_wp_lk_kassa = 11000001;
+UPDATE `wp_lk_kassa1` SET seria = 255, machineNumber = 61 where id_wp_lk_kassa = 11000002;
+UPDATE `wp_lk_kassa1` SET seria = 255, machineNumber = 62 where id_wp_lk_kassa = 11000003;
+UPDATE `wp_lk_kassa1` SET seria = 255, machineNumber = 63 where id_wp_lk_kassa = 11000004;
+UPDATE `wp_lk_kassa1` SET seria = 255, machineNumber = 64 where id_wp_lk_kassa = 12000001;
+UPDATE `wp_lk_kassa1` SET seria = 255, machineNumber = 65 where id_wp_lk_kassa = 13000002;
+UPDATE `wp_lk_kassa1` SET seria = 255, machineNumber = 66 where id_wp_lk_kassa = 13000003;
+UPDATE `wp_lk_kassa1` SET seria = 255, machineNumber = 67 where id_wp_lk_kassa = 16000001;
+UPDATE `wp_lk_kassa1` SET seria = 255, machineNumber = 68 where id_wp_lk_kassa = 19000002;
+UPDATE `wp_lk_kassa1` SET seria = 255, machineNumber = 69 where id_wp_lk_kassa = 22000002;
+
+
+
+
+
+
+
+
+
+
+
+// таблица wp_lk_kassaADD // Добавить ККТ
+
+    CREATE TABLE IF NOT EXISTS `wp_lk_kassaADD` (
+      `id_user` BIGINT unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY,
+      `user` varchar(254) NOT NULL,
+      `userInn` varchar(12),
+      `retailAddress` varchar(254),
+      `retailPlace` varchar(96),
+      `kktRegId` varchar(20),
+      `InnOFD` varchar(20),
+      `NameOFD` varchar(48),
+      `sellerAddress` varchar(48),
+      `taxationType` TINYINT unsigned,
+      `dateTime` DATETIME,
+      `documentKktVersion` TINYINT unsigned,
+      `KKTMODE` TINYINT unsigned,
+      `ADVANCEDKKTMODE` TINYINT unsigned,
+      `paymentAgentType` TINYINT unsigned,
+      `FPS` varchar(6),
+      `synchronization` TINYINT unsigned,
+      `seria` TINYINT unsigned NOT NULL,
+      `machineNumber` varchar(7) NOT NULL,
+      `IDdatabase` TINYINT unsigned NOT NULL,
+      FOREIGN KEY (id_user) REFERENCES wp_users(ID)
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+alter table wp_lk_kassaADD ADD `wp_id_firm` BigInt Unsigned;
+
+
+
+
+
+// Добавление таблицы wp_lk_kassaADD
+
+    CREATE TABLE IF NOT EXISTS `wp_lk_kassaADD` (
+      `id_user` BIGINT unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY,
+      `user` varchar(254) NOT NULL,
+      `userInn` varchar(12),
+      `retailAddress` varchar(254),
+      `retailPlace` varchar(96),
+      `kktRegId` varchar(20),
+      `InnOFD` varchar(20),
+      `NameOFD` varchar(48),
+      `sellerAddress` varchar(48),
+      `taxationType` TINYINT unsigned,
+      `dateTime` DATETIME,
+      `documentKktVersion` TINYINT unsigned,
+      `KKTMODE` TINYINT unsigned,
+      `ADVANCEDKKTMODE` TINYINT unsigned,
+      `paymentAgentType` TINYINT unsigned,
+      `FPS` varchar(6),
+      `synchronization` TINYINT unsigned,
+      `seria` TINYINT unsigned,
+      `machineNumber` varchar(7),
+      `IDdatabase` TINYINT unsigned,
+      `wp_id_firm` BigInt Unsigned
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+// рабочий запрос
+INSERT INTO `wp_lk_kassaADD` (`user`, `userInn`, `retailAddress`, `retailPlace`, `kktRegId`, `sellerAddress`, `taxationType`, `dateTime`, `documentKktVersion`, `KKTMODE`, `ADVANCEDKKTMODE`, `paymentAgentType`, `FPS`, `synchronization`, `seria`, `machineNumber`, `IDdatabase`, `wp_id_firm`) VALUES ('', '', '', '', '', '', 1, '2018-06-23 10:37:22', 1, 1, 1, 1, '', 1, 1, '', 1, 1);
+
+
+INSERT INTO `wp_lk_kassaADD` (`user`, `userInn`, `retailAddress`, `retailPlace`, `kktRegId`, `sellerAddress`, `taxationType`, `dateTime`, `documentKktVersion`, `KKTMODE`, `ADVANCEDKKTMODE`, `paymentAgentType`, `FPS`, `synchronization`, `seria`, `machineNumber`, `IDdatabase`, `wp_id_firm`) VALUES ('', '', '', '', '', '', 1, '2018-06-23 10:37:22', 1, 1, 1, 1, '123456', 1, 1, '1234567', 1, 1);
+
+INSERT INTO `wp_lk_kassaADD` (`user`, `userInn`, `retailAddress`, `retailPlace`, `kktRegId`, `sellerAddress`, `taxationType`, `dateTime`, `documentKktVersion`, `KKTMODE`, `ADVANCEDKKTMODE`, `paymentAgentType`, `FPS`, `synchronization`, `seria`, `machineNumber`, `IDdatabase`, `wp_id_firm`) VALUES ('', '', '', '', '', '', 1, '2018-06-23 10:37:22', 1, 1, 1, 1, '', 1, 1, '', 1, 1);
+
+
+INSERT INTO `wp_lk_kassaADD` (`user`, `userInn`, `retailAddress`, `retailPlace`, `kktRegId`, `sellerAddress`, `taxationType`, `dateTime`, `documentKktVersion`, `KKTMODE`, `ADVANCEDKKTMODE`, `paymentAgentType`, `FPS`, `synchronization`, `seria`, `machineNumber`, `IDdatabase`, `wp_id_firm`) VALUES ('', '', '', '', '', '', , '', '', '', '', '', '', '', '', '', '', '');
+
+INSERT INTO `wp_lk_kassa1` (`id_wp_lk_kassa`, `id_user`, `id_kassa`, `user`, `userInn`, `retailAddress`, `retailPlace`, `kktRegId`, `InnOFD`, `NameOFD`, `sellerAddress`, `taxationType`, `dateTime`, `documentKktVersion`, `KKTMODE`, `ADVANCEDKKTMODE`, `paymentAgentType`, `FPS`, `synchronization`, `seria`, `machineNumber`, `IDdatabase`) VALUES (1000037, 1, 37, NAmekursk, 123456789012, kursk, kursk, 123456789012345678, 1, ИМЯ_ОФД, ya@bk.ru, 1, 2018-06-23 10:37:22, 1, 1, 1, 1, 123456, 1, 1, 1238, 3)
+
+
+
+
+
+
+SELECT id_user_firm, id_user_firm, filename, Vid, Inf FROM wp_lk_firm where id_user = 1 AND wp_id_firm = 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// тригер wp_lk_kassaADD
+DECLARE ID_users BIGINT unsigned;
+CREATE TRIGGER ID AFTER INSERT
+ON wp_users
+BEGIN
+DECLARE ID_users BIGINT unsigned;
+
+ID_users = SELECT COUNT(DISTINCT(ID)) FROM wp_users;
+
+INSERT INTO `wp_lk_kassaADD` (`id_user`, `user`, `userInn`, `retailAddress`, `retailPlace`, `kktRegId`, `sellerAddress`, `taxationType`, `dateTime`, `documentKktVersion`, `KKTMODE`, `ADVANCEDKKTMODE`, `paymentAgentType`, `FPS`, `synchronization`, `seria`, `machineNumber`, `IDdatabase`) VALUES (ID_users, 'NAmekursk', '123456789012', 'kursk', 'kursk', '12345678901234567890', 'ya@bk.ru', 1, '2018-06-23 10:37:22', 1, 1, 1, 1, '123456', 1, 1, '1234567', 1);
+END;
+NEW.ID
+
+
+
+
+
+CREATE TRIGGER trig BEFORE INSERT ON wp_users
+FOR EACH ROW
+BEGIN
+INSERT INTO `wp_lk_kassaADD` (`id_user`, `user`, `userInn`, `retailAddress`, `retailPlace`, `kktRegId`, `sellerAddress`, `taxationType`, `dateTime`, `documentKktVersion`, `KKTMODE`, `ADVANCEDKKTMODE`, `paymentAgentType`, `FPS`, `synchronization`, `seria`, `machineNumber`, `IDdatabase`) VALUES (4, 'NAmekursk', '123456789012', 'kursk', 'kursk', '12345678901234567890', 'ya@bk.ru', 1, '2018-06-23 10:37:22', 1, 1, 1, 1, '123456', 1, 1, '1234567', 1);
+END;
+
+
+
+
+CREATE TRIGGER products_before_insert BEFORE INSERT ON wp_users FOR EACH ROW BEGIN INSERT INTO `wp_lk_kassaADD` (`id_user`, `user`, `userInn`, `retailAddress`, `retailPlace`, `kktRegId`, `sellerAddress`, `taxationType`, `dateTime`, `documentKktVersion`, `KKTMODE`, `ADVANCEDKKTMODE`, `paymentAgentType`, `FPS`, `synchronization`, `seria`, `machineNumber`, `IDdatabase`) VALUES (4, 'NAmekursk', '123456789012', 'kursk', 'kursk', '12345678901234567890', 'ya@bk.ru', 1, '2018-06-23 10:37:22', 1, 1, 1, 1, '123456', 1, 1, '1234567', 1); END;
+
+
+
+CREATE TRIGGER trig  AFTER INSERT ON wp_users
+FOR EACH ROW
+BEGIN
+INSERT INTO wp_lk_kassaADD SET id_user = 6, user = 'NAmekursk', userInn = '123456789012', retailAddress= 'kursk', retailPlace= 'kursk', kktRegId= '12345678901234567890', sellerAddress='ya@bk.ru', taxationType=1, dateTime='2018-06-23 10:37:22', documentKktVersion=1, KKTMODE=1, ADVANCEDKKTMODE=1, paymentAgentType=1, FPS='123456', synchronization=1, seria=1, machineNumber='1234567', IDdatabase=1 ;
+END;
+
+
+
+// INSERT INTO wp_lk_kassaADD SET id_user = 5, user = 'NAmekursk', userInn = '123456789012', retailAddress= 'kursk', retailPlace= 'kursk', kktRegId= '12345678901234567890', sellerAddress='ya@bk.ru', taxationType=1, dateTime='2018-06-23 10:37:22', documentKktVersion=1, KKTMODE=1, ADVANCEDKKTMODE=1, paymentAgentType=1, FPS='123456', synchronization=1, seria=1, machineNumber='1234567', IDdatabase=1 ;
+
+
+
+
+
+
+
+
+
+
+INSERT INTO `wp_lk_kassaADD` (`id_user`, `user`, `userInn`, `retailAddress`, `retailPlace`, `kktRegId`, `sellerAddress`, `taxationType`, `dateTime`, `documentKktVersion`, `KKTMODE`, `ADVANCEDKKTMODE`, `paymentAgentType`, `FPS`, `synchronization`, `seria`, `machineNumber`, `IDdatabase`) VALUES (1, 'NAmekursk', '123456789012', 'kursk', 'kursk', '12345678901234567890', 'ya@bk.ru', 1, '2018-06-23 10:37:22', 1, 1, 1, 1, '123456', 1, 1, '1234567', 1);
+
+// SELECT COUNT(DISTINCT(id_kassa)) FROM wp_lk_kassa1 WHERE id_user = "' . $id_user . '"   ORDER BY id_kassa')
+
+
+
+
+
+
+// UPDATE `wp_lk_kassaADD` SET wp_id_firm = '103' where id_user = 1
+
+
+
+
+
+
+
+
+   CREATE TABLE IF NOT EXISTS `wp_test` (
+      `id_wp_lk_kassa` BIGINT unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY,
+      `TEXT` TEXT
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+
+
+
+
+           $id1_db = $id_user * 10000000+100000;
+            $id2_db = $id_user * 10000000+200000;
+            $id3_db = $id_user * 10000000+300000;
+            $id4_db = $id_user * 10000000+400000;
+            $id5_db = $id_user * 10000000+500000;
+            $id6_db = $id_user * 10000000+600000;
+            $id7_db = $id_user * 10000000+700000;
+            $id8_db = $id_user * 10000000+800000;
+            $id9_db = $id_user * 10000000+900000;
+
+
+            // ".$id1_db."
+
+
+
+            $INSErT = "INSERT INTO `wp_lk_db` (`wp_bd_id`, `id_user`, `IDdatabase`, `Kode`, `Strix`, `NameData`, `kolvo`, `sekcia`, `price`) VALUES (".$id1_db.", ".$id_user.", 1, 1, '', '-', 0, 0, 0), (".$id2_db.", ".$id_user.", 2, 0, '', '-', 0, 0, 0), (".$id3_db.", ".$id_user.", 3, 0, '', '-', 0, 0, 0), (".$id4_db.", ".$id_user.", 4, 0, '', '-', 0, 0, 0), (".$id5_db.", ".$id_user.", 5, 0, '', '-', 0, 0, 0), (".$id6_db.", ".$id_user.", 6, 0, '', '-', 0, 0, 0), (".$id7_db.", ".$id_user.", 7, 0, '', '-', 0, 0, 0), (".$id8_db.", ".$id_user.", 8, 0, '', '-', 0, 0, 0), (".$id9_db.", ".$id_user.", 9, 0, '', '-', 0, 0, 0) ";
+            
+
+
+
+
+
+// 
+// 
+// 
+// 
+// 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  INSERT INTO `wp_lk_kassa1` (`id_wp_lk_kassa`, `id_user`, `id_kassa`, `user`, `userInn`, `retailAddress`, `retailPlace`, `kktRegId`, `InnOFD`, `NameOFD`, `sellerAddress`, `taxationType`, `dateTime`, `documentKktVersion`, `KKTMODE`, `ADVANCEDKKTMODE`, `paymentAgentType`, `FPS`, `synchronization`, `seria`, `machineNumber`, `IDdatabase`) VALUES (1000001, 1, 1, 'NAmekursk', '123456789012', 'kursk', 'kursk', '12345678901234567890', '123456789012', 'OFD.ru', 'ya@bk.ru', 1, '2018-06-23 10:37:22', 1, 1, 1, 1, '123456', 1, 1, '1234567', 1),  (1000002, 1, 2, 'NAmekursk', '123456789012', 'kursk', 'kursk', '12345678901234567890', '123456789012', 'OFD.ru', 'ya@bk.ru', 1, '2018-06-23 10:37:22', 1, 1, 1, 1, '111111', 1, 1, '1234568', 1);
+
+
+
+
+ INSERT INTO `wp_lk_kassa1` (`id_wp_lk_kassa`, `id_user`, `id_kassa`, `user`, `userInn`, `retailAddress`, `retailPlace`, `kktRegId`, `sellerAddress`, `taxationType`, `dateTime`, `documentKktVersion`, `KKTMODE`, `ADVANCEDKKTMODE`, `paymentAgentType`, `FPS`, `synchronization`, `seria`, `machineNumber`, `IDdatabase`) VALUES (1000001, 1, 1, 'NAmekursk', '123456789012', 'kursk', 'kursk', '12345678901234567890', 'ya@bk.ru', 1, '2018-06-23 10:37:22', 1, 1, 1, 1, '123456', 1, 1, '1234567', 1),  (1000002, 1, 2, 'NAmekursk', '123456789012', 'kursk', 'kursk', '12345678901234567890', 'ya@bk.ru', 1, '2018-06-23 10:37:22', 1, 1, 1, 1, '111111', 1, 1, '1234568', 1);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+INSERT INTO `wp_lk_kassa1` (`id_wp_lk_kassa`, `id_user`, `id_kassa`, `user`, `userInn`, `retailAddress`, `retailPlace`, `kktRegId`, `InnOFD`, `NameOFD`, `sellerAddress`, `taxationType`, `dateTime`, `documentKktVersion`, `KKTMODE`, `ADVANCEDKKTMODE`, `paymentAgentType`, `FPS`, `synchronization`, `seria`, `machineNumber`, `IDdatabase`) VALUES (1000001, 1, 1, ' ', ' ', ' ', ' ', ' ', ' ', ' ', ' ', 1, ' ', 1, 1, 1, 1, ' ', 1, 1, '123', 1);
+
+
+
+
+
+
+
+
+SELECT user, userInn, retailAddress, retailPlace, kktRegId, InnOFD, NameOFD, sellerAddress, taxationType, dateTime, documentKktVersion, KKTMODE, ADVANCEDKKTMODE, paymentAgentType, FPS, synchronization, seria, machineNumber, IDdatabase FROM wp_lk_kassa1 where machineNumber = 1234567 and seria = 1;
+
+
+
+`2018-06-23 10:37:22`
+
+
+SELECT distinct IDdatabase FROM wp_lk_db where id_user = 1;
+
+
+SELECT * FROM wp_lk_kassa1 WHERE id_user = 1 and seria = 1 and machineNumber = '1234567';
+1234567';
+
+
+   INSERT INTO `wp_lk_kassa` (`id`, `id_user`, `id_kassa`, `seria`, `machineNumber`,`IDdatabase`) VALUES (1, 1, 1, 1, '1234567', 1), (2, 1, 1, 2, '1234568', 1);
+
+
+
+   INSERT INTO `wp_lk_kassa` (`id`, `id_user`, `id_kassa`, `seria`, `machineNumber`,`IDdatabase`) VALUES (1, 10100001, 1, 2, '1234567', 1),(2, 10100001, 2, 1, '1234568', 1);
+
+
+
+
+
+
+
+UPDATE table SET (rows) DATA ('values');
+UPDATE table SET row1 = 'value1', row2 = 'value2';
+
+UPDATE wp_lk_kassa SET id_user = 1, id_kassa = 3, seria = 2, machineNumber = '1234569', IDdatabase = 1 where id = 1;
+
+delete wp_lk_db 
+
+
+
+Таблица wp_lk_db:
+
+    CREATE TABLE IF NOT EXISTS `wp_lk_db` (
+      `wp_bd_id`  BIGINT unsigned NOT NULL PRIMARY KEY,
+      `id_user` BIGINT unsigned NOT NULL,
+      `IDdatabase` TINYINT unsigned NOT NULL,
+      `Kode` SMALLINT unsigned NOT NULL,
+      `Strix` varchar(13),
+      `NameData` varchar(96) NOT NULL,
+      `kolvo` double,
+      `sekcia` TINYINT unsigned NOT NULL,
+      `price` double NOT NULL,
+      FOREIGN KEY (id_user) REFERENCES wp_users(ID)
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+
+alter table wp_lk_db CHANGE NameData NameData VARCHAR(96);
+
+
+alter table wp_lk_db CHANGE kolvo kolvo double;
+
+alter table wp_lk_db ADD `NameDatabase` varchar(180);
+
+
+
+
+
+
+Таблица wp_lk_firm:
+
+    CREATE TABLE IF NOT EXISTS `wp_lk_firm` (
+      `wp_id_firm` BIGINT unsigned NOT NULL PRIMARY KEY,
+      `id_user` BIGINT unsigned NOT NULL,
+      `id_user_firm` TINYINT unsigned NOT NULL,
+      `Vid` TINYINT unsigned NOT NULL,
+      `Inf` varchar(160),
+      `filename` varchar(180),
+      `imageType` varchar(25),
+      `size` BigInt Unsigned,
+      `file` MEDIUMBLOB,
+      FOREIGN KEY (id_user) REFERENCES wp_users(ID)
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+
+
+alter table wp_lk_firm ADD `filename` varchar(180);
+alter table wp_lk_firm ADD `imageType` varchar(25); // fileType заменить. 
+
+alter table wp_lk_firm ADD `size` BigInt Unsigned;
+
+
+
+
+
+
+
+
+
+
+    CREATE TABLE IF NOT EXISTS `wp_lk_firm` (
+      `wp_id_firm` BIGINT unsigned NOT NULL PRIMARY KEY,
+      `id_user` BIGINT unsigned NOT NULL,
+      `id_user_firm` TINYINT unsigned NOT NULL,
+      `Vid` TINYINT unsigned NOT NULL,
+      `Inf` varchar(160),
+      `filename` varchar(180),
+      `imageType` varchar(25),
+      `size` BigInt Unsigned,
+      FOREIGN KEY (id_user) REFERENCES wp_users(ID)
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+
+
+ERROR in new process creation: Resource temporarily unavailable
+
+SELECT id_user_firm, filename, Vid, Inf FROM wp_lk_firm where id_user = 1 AND wp_id_firm = 103
+
+
+INSERT INTO wp_lk_firm(wp_id_firm, id_user, id_user_firm, Vid, Inf, imageType, file)	VALUES('$wp_id_firm_first', '$id_user', '$Kode', '$Kode', '', '{$imageProperties['mime']}', '{$imgData}')"
+
+
+
+
+`kolvo` float,
+
+SELECT wp_bd_id, Kode, Strix, NameData, kolvo, sekcia, price FROM wp_lk_db where id_user = 1 and IDdatabase = 1 ORDER BY wp_bd_id
+
+SELECT wp_bd_id, Kode, Strix, NameData, kolvo, sekcia, price FROM wp_lk_db WHERE id_user = 1 and IDdatabase = 1 and wp_bd_id > 10100000 ORDER BY wp_bd_id LIMIT 16
+
+
+
+
+"SELECT wp_bd_id, Kode, Strix, NameData, kolvo, sekcia, price FROM wp_lk_db WHERE id_user = 1 and IDdatabase = 1 and wp_bd_id > 10100000 ORDER BY wp_bd_id DESC LIMIT 16";
+
+
+
+
+    INSERT INTO `wp_lk_db` (`wp_bd_id`, `id_user`, `IDdatabase`, `Kode`, `Strix`, `NameData`, `kolvo`, `sekcia`, `price`) VALUES (10100001,1, 1, 1, '1234567890123', 'Tort', 10, 2, 10.10),
+    (10200002, 1, 1, 2, '1234567890124', 'Tort B KBADPATE', 100, 2, 10.10);
+
+
+INSERT INTO `wp_lk_db` (`wp_bd_id`, `id_user`, `IDdatabase`, `Kode`, `Strix`, `NameData`, `kolvo`, `sekcia`, `price`) VALUES (1, 1, 1, 1, '1234567890123', 'tort', 10, 2, 10.10), (2, 1, 1, 2, '1234567890123', 'B KBADPATE', 100, 2, 10.12);
+
+
+
+    INSERT INTO `wp_lk_db` (`wp_bd_id`, `id_user`, `IDdatabase`, `Kode`, `Strix`, `NameData`, `kolvo`, `sekcia`, `price`) VALUES (20200001,1, 2, 1, '1234567890123', 'Tort', 10, 2, 10.10),    (20200002,1, 2, 2, '1234567890124', 'Tort B KBADPATE', 100, 2, 10.10);
+
+SELECT * FROM wp_lk_db WHERE IDdatabase = 1 ORDER BY wp_bd_id 
+
+
+6d6d 6573 7361 6765 200a            ..mmessage..
+
+		020c 0002 3132 3334 3536  }x;5......123456
+0x0040: 	3701 000f
+
+
+
+09:00:03.776360 IP aleks.bary.example.com.4444 > navikur.ru.53254: Flags [P.], seq 1:194, ack 16, win 453, options [nop,nop,TS val 127150363 ecr 4128858154], length 193
+	0x0000:  0015 fa81 11bf 5254 00a3 cb15 0800 4500  ......RT......E.
+	0x0010:  00f5 9711 4000 4006 0551 b9bc b665 5bf0  ....@.@..Q...e[.
+	0x0020:  d18e 115c d006 b410 9ba1 cb7d 6ab1 8018  ...\.......}j...
+	0x0030:  01c5 9e88 0000 0101 080a 0794 291b f619  ............)...
+	0x0040:  602a 4142 4201 0101 0101 0101 d001 0135  `*ABB..........5
+	0x0050:  3500 00d0 0000 0000 0000 00d0 0000 0000  5...............
+	0x0060:  0000 00d0 0000 4200 0000 00d0 0000 0002  ......B.........
+	0x0070:  0006 8135 9401 0002 0000 0000 d000 0035  ...5...........5
+	0x0080:  3500 00d0 0000 0000 0000 00d0 0000 0000  5...............
+	0x0090:  0000 00d0 0000 0000 0000 00d0 0000 0002  ................
+	0x00a0:  0006 8135 9402 0003 0000 0000 d000 0035  ...5...........5
+	0x00b0:  3500 00d0 0000 0000 0000 00d0 0000 0000  5...............
+	0x00c0:  0000 00d0 0000 0000 0000 00d0 0000 0002  ................
+	0x00d0:  0006 8135 9403 0004 0000 0000 d000 0035  ...5...........5
+	0x00e0:  3500 00d0 0000 0000 0000 00d0 0000 0000  5...............
+	0x00f0:  0000 00d0 0000 0000 0000 00d0 0000 0002  ................
+	0x0100:  0006 81             
+
+
+09:00:03.774223 IP navikur.ru.53254 > aleks.bary.example.com.4444: Flags [P.], seq 1:16, ack 1, win 229, options [nop,nop,TS val 4128858154 ecr 127143086], length 15
+	0x0000:  5254 00a3 cb15 0015 fa81 11bf 0800 4500  RT............E.
+	0x0010:  0043 68ad 4000 3206 4267 5bf0 d18e b9bc  .Ch.@.2.Bg[.....
+	0x0020:  b665 d006 115c cb7d 6aa2 b410 9ba1 8018  .e...\.}j.......
+	0x0030:  00e5 c1fc 0000 0101 080a f619 602a 0794  ............`*..
+	0x0040:  0cae 4865 6c6c 6f20 6974 2773 206d 6521  ..Hello.it's.me!
+	0x0050:  0a 
+               
+
+
+
+
+
+
+
+                $id_user=$_POST["hide_id_user"];//1;
+
+                $IDdatabase = $_POST["hide_IDdatabase"];
+
+
+<?php
+
+  // создание сессии
+  session_start();
+
+ini_set('session.gc_maxlifetime', 10800); //30 минут
+
+	if( (isset($_SESSION['hide_id_user'])) || (isset($_SESSION['hide_IDdatabase']))) 
+	{
+ 		$_SESSION['hide_id_user'] = $id_user;  			// если параметр сущесвует
+ 		$_SESSION['hide_IDdatabase'] = $hide_IDdatabase; 
+	}
+	else 
+	{
+ 		$_SESSION['hide_id_user'] = $id_user;
+ 		$_SESSION['hide_IDdatabase'] = $hide_IDdatabase;
+	}
+ 
+//  $msg = "Вы посещали эту страницу ".  $_SESSION['counter'];
+//  $msg .= " в текущей сессии.";
+?>
+
+<?php
+
+
+
+?>
+
+https://212.164.229.78/
+
+INSERT INTO `wp_lk_db` (`wp_bd_id`, `id_user`, `IDdatabase`, `Kode`, `Strix`, `NameData`, `kolvo`, `sekcia`, `price`) VALUES (20100001, 2, 1, 1, '', '', 0, 0, 0), (20200001, 2, 2, 1, '', '', 0, 0, 0), (20300001, 2, 3, 1, '', '', 0, 0, 0), (20400001, 2, 4, 1, '', '', 0, 0, 0), (20500001, 2, 5, 1, '', '', 0, 0, 0), (20600001, 2, 6, 1, '', '', 0, 0, 0), (20700001, 2, 7, 1, '', '', 0, 0, 0), (20800001, 2, 8, 1, '', '', 0, 0, 0), (20900001, 2, 9, 1, '', '', 0, 0, 0)
+
+
+
+
+
+
+
+
+
+INSERT INTO `wp_lk_db` (`wp_bd_id`, `id_user`, `IDdatabase`, `Kode`, `Strix`, `NameData`, `kolvo`, `sekcia`, `price`) VALUES (60100001, 6, 1, 1, '', '-', 0, 0, 0), (60200001, 6, 2, 1, '', '-', 0, 0, 0), (60300001, 6, 3, 1, '', '-', 0, 0, 0), (60400001, 6, 4, 1, 0, '-', 0, 0, 0), (60500001, 6, 5, 1, 0, '-', 0, 0, 0), (60600001, 6, 6, 1, 0, '-', 0, 0, 0), (60700001, 6, 7, 1, 0, '-', 0, 0, 0), (60800001, 6, 8, 1, 0, '-', 0, 0, 0), (60900001, 6, 9, 1, 0, '-', 0, 0, 0)
+
+
+
+
+
+// 
+
+
+
+
+
+
+
+
+
+
+'SELECT IDdatabase, wp_bd_id, NameDatabase FROM wp_lk_db where {SELECT IDdatabase, wp_bd_id, NameDatabase FROM wp_lk_db where id_user = "' . $id_user . '"} '
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### Настройка принтера
 http://ru.d-ws.biz/articles/kyocera-m2030dn-lan-scan.shtml
 
