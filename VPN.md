@@ -109,6 +109,8 @@ sudo nano /etc/rc.local
 iptables -t nat -A POSTROUTING -s 10.8.0.0/24 -o eth0 -j MASQUERADE
 
 
+### Еще вводил данные с сайта
+https://1cloud.ru/help/linux/openvpnserver_debian7_ubuntu12
 
 
 
