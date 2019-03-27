@@ -60,7 +60,7 @@ scp /path/to/file username@a:/path/to/destination
 scp username@b:/path/to/file /path/to/destination
 
 
-### Добавить в автозагрузку
+### Добавить в автозагрузку !!! клиент !!!!
 
 cd /etc/openvpn && sudo mv client.ovpn client.conf && sudo reboot
 
@@ -80,7 +80,8 @@ grep forward /etc/sysctl.conf
 # net.ipv4.ip_forward = 1
 
 ### 2. Первичная настройка iptables:
-sudo iptables -t nat -A POSTROUTING -s 10.8.0.0/24 -o eth0 -j MASQUERADE
+sudo iptables -t nat -A POSTROUTING -s 10.8.0.0/24 -o ens3 -j MASQUERADE
+#sudo iptables -t nat -A POSTROUTING -s 10.8.0.0/24 -o eth0 -j MASQUERADE
 
 ### 3. Установка dnsmasq
 sudo apt-get install dnsmasq
@@ -106,6 +107,8 @@ push "redirect-gateway tun0 bypass-dhcp"
 sudo nano /etc/rc.local
 
 iptables -t nat -A POSTROUTING -s 10.8.0.0/24 -o eth0 -j MASQUERADE
+
+
 
 
 
