@@ -256,3 +256,28 @@ return 0;
 } 
 
 // Конец примера 
+
+
+////////
+http://www.cryptopro.ru/sites/default/files/docs/description_csp_r3.pdf
+////////
+http://cpdn.cryptopro.ru/content/csp40/html/architecture.html
+///////
+
+
+
+
+### ЕГАИС. Устанавливаем УТМ на Debian (Ubuntu)
+https://interface31.ru/tech_it/2016/12/egais-ustanavlivaem-utm-na-debian-ubuntu.html
+
+### http://egaisa.net/forum/index.php?topic=789.15
+
+https://egais-help.ru/download/utm
+
+###
+https://wiki.yola.ru/crypto_pro_csp:crypto_pro_csp
+
+###
+
+
+
